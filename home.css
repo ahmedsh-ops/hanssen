@@ -643,67 +643,52 @@ body.dark .footer-column a:hover {
 }
 }
 
-@media all and (min-width: 769px) and (max-width: 1279px) {
-    * {
+@media (min-width: 481px) and (max-width: 1279px) {
+
+        * {
     box-sizing: border-box;
 
 }
 
 body {
-    margin: 0px;
+    margin: 10px;
     padding: 0px;
     background-color: rgb(255, 255, 255);
+
 }
 
-body::-webkit-scrollbar {
-    display: none;
-}
 
 body.dark {
     background-color: #000000;
-}
 
+}
 
 .home {
     width: 100%;
     display: flex;
+    flex-direction: column;
 }
 
-.home .div1 {
-    top: 0px;
-    left: 0px;
+.div1 {
     background-size: cover;
-    background-position: end;
+    background-position-x: center;
+    background-position-y: END;
     background-repeat: no-repeat;
+    position: relative;
     width: 100%;
     border-radius: 25px;
-    height: 100vh;
-    position: relative;
-    display: flex;
-    border: 10px solid rgb(255, 255, 255);
-    border-right: 5px solid rgb(255, 255, 255) ;
+    height: 1400px;
 }
 
-body.dark .home .div1,
-body.dark .home .div3 {
-    border: 10px solid rgb(0, 0, 0);
-}
-
-body.dark .home .div1{
-    border-right: 5px solid rgb(0, 0, 0)  ;
-}
-body.dark .home .div3{
-    border-left: 5px solid rgb(0, 0, 0)  ;
-}
-body.dark .div1 header::after,
-body.dark .div1 header::before,
+body.dark header::after,
+body.dark header::before,
 body.dark .types .box h3::before,
 body.dark .types .box h3::after {
     border-top: 9px solid #000000;
     border-left: 9px solid #000000;
 }
 
-body.dark .div1 header,
+body.dark header,
 body.dark .div1 .home1 p,
 body.dark .types .box h3 {
     background-color: rgb(0, 0, 0);
@@ -716,26 +701,40 @@ body.dark .div1 p::before {
 }
 
 body.dark .div1 .home1 p,
-body.dark .div1 header nav ul li a,
-body.dark .div1 header .logo a,
+body.dark header nav ul li a,
+body.dark header .logo a,
 body.dark .eme1 .name1,
 body.dark .types .box h3 {
     color: rgb(231, 231, 231);
 }
 
-.div1 header {
+.fixed {
+    z-index: 999;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    background-color: #6b3f3f00;
+    border: 10px solid rgb(255, 255, 255);
+    border-radius: 0px 0px 20px 20px;
+}
+
+body.dark .fixed {
+    border: 10px solid rgb(0, 0, 0);
+}
+
+header {
     display: flex;
     background-color: rgb(255, 255, 255);
-    width: 500px;
-    height: 50px;
     justify-content: center;
+    position: fixed;
     align-items: center;
-    padding-bottom: 10PX;
     border-radius: 0px 0px 25px 0px;
 
 }
 
-.div1 header .logo a {
+header .logo a {
     text-decoration: none;
     color: rgb(0, 0, 0);
     font-family: 'Poppins', sans-serif;
@@ -743,10 +742,10 @@ body.dark .types .box h3 {
     font-size: 25px;
 }
 
-.div1 header::after {
+header::after {
     content: "";
     position: absolute;
-    top: 41px;
+    top: 44px;
     left: -9px;
     width: 30PX;
     height: 30px;
@@ -756,11 +755,11 @@ body.dark .types .box h3 {
     border-top-left-radius: 30px;
 }
 
-.div1 header::before {
+header::before {
     content: "";
     position: absolute;
     top: -9px;
-    left: 491Px;
+    left: 484Px;
     width: 30PX;
     height: 30px;
     background-color: transparent;
@@ -769,21 +768,20 @@ body.dark .types .box h3 {
     border-top-left-radius: 30px;
 }
 
-.div1 header nav {
+header nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 100%;
     padding: 0px 20px;
 }
 
-.div1 header nav ul {
+header nav ul {
     display: flex;
     list-style: none;
     gap: 20px;
 }
 
-.div1 header nav ul li a {
+header nav ul li a {
     text-decoration: none;
     font-family: 'Poppins', sans-serif;
     color: #000000;
@@ -791,7 +789,7 @@ body.dark .types .box h3 {
     font-weight: 400;
 }
 
-.div1 header button {
+header button {
     width: 40px;
     height: 20px;
     border: none;
@@ -806,12 +804,12 @@ body.dark .types .box h3 {
     border-radius: 25px;
 }
 
-body.dark .div1 header button {
+body.dark header button {
     background-color: rgb(255, 255, 255);
     justify-content: flex-end;
 }
 
-.div1 header button .toggle {
+header button .toggle {
     width: 15px;
     height: 15px;
     background-color: rgb(255, 255, 255);
@@ -823,7 +821,7 @@ body.dark header button .toggle {
 
 }
 
-body.dack .div1 header button::after {
+body.dack header button::after {
     content: "";
     position: absolute;
     top: 11px;
@@ -833,13 +831,14 @@ body.dack .div1 header button::after {
     background-color: rgb(235, 0, 0);
     border-radius: 50%;
 }
-
 .div1 .home1 p {
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+    transform: translate(1px, 304px);
     background-color: #ffffff;
     border-top-left-radius: 30px;
-    bottom: -15px;
+    bottom: 0px;
     right: 0px;
     position: absolute;
     padding: 10px 20px;
@@ -862,7 +861,7 @@ body.dack .div1 header button::after {
     content: "";
     position: absolute;
     top: 17px;
-    right: 117.2px;
+    right: 160px;
     width: 20PX;
     height: 20px;
     background-color: transparent;
@@ -872,62 +871,30 @@ body.dack .div1 header button::after {
 }
 
 
-.home .div2 {
-    width: 50%;
-}
-
-.home .div3 {
+.div3 {
     top: 0px;
+    margin-top: 20px;
+
     right: 0px;
     width: 100%;
-    border: 10px solid rgb(255, 255, 255);
-    border-left: 5px solid rgb(255, 255, 255) ;
 }
 
-.home .div3 .card1 {
-    width: 100%;
-    height: 300px;
-    background-color: rgba(255, 255, 255, 0);
-    border-radius: 20px;
-    display: flex;
-    gap: 5px;
-    justify-content: space-between;
-}
 
-.home .div3 .card1 .eme1 {
+.card1 .eme1 {
     width: 65%;
     height: 300px;
-    background-color: rgb(241, 241, 241);
-    display: flex ;
+    display: flex;
     flex-direction: column;
     justify-content: space-between;
     border-radius: 20px;
     padding: 10px;
+    background-color: rgba(241, 241, 241);
 }
 
 .eme1 .name1 {
     display: flex;
+    margin: 20px 20px 0px;
     align-items: center;
-}
-
-.eme1 .name2 {
-    background-color: rgba(75, 72, 68, 0);
-    color: #000000;
-    margin-left: 40px;
-    padding: 0px;
-    justify-self: flex-end;
-}
-
-body.dark .eme1 .name2 {
-    color: rgb(231, 231, 231);
-}
-
-.eme1 .name2 p {
-    font-family: 'Poppins', sans-serif;
-    font-size: 16px;
-    font-weight: 500;
-    width: 80%;
-    line-height: 25px;
 }
 
 .eme1 .ime {
@@ -944,6 +911,9 @@ body.dark .eme1 .name2 {
 .card1 .eme2 {
     width: 35%;
     height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     margin-left: 10px;
     background-color: rgba(241, 241, 241, 0);
 }
@@ -959,10 +929,9 @@ body.dark .eme1 .name2 {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: rgba(241, 241, 241);
-    padding-left: 10px;
+    background-color: rgb(241, 241, 241);
+    padding: 0px 10px;
     border-radius: 10px;
-    margin-bottom: 10px;
     font-family: 'Poppins', sans-serif;
     transition: 0.3s ease;
     cursor: pointer;
@@ -1000,14 +969,15 @@ body.dark .div3 .card4 .a {
     background-color: rgba(255, 255, 255, 0.151);
 }
 
-body.dark .eme2 .test:hover , body.dark .aall .a:hover {
+body.dark .eme2 .test:hover,
+body.dark .aall .a:hover {
     color: rgb(231, 231, 231);
     background-color: rgba(231, 231, 231, 0.292);
 }
 
 body.dark .eme2 .me,
-body.dark .div3 .card4 .a2 ,
-  body.dark .footer{
+body.dark .div3 .card4 .a2,
+body.dark .footer {
     background-color: rgb(241, 241, 241);
     color: rgb(0, 0, 0);
 }
@@ -1055,6 +1025,7 @@ body.dark .div3 .card2 a {
 .types .box {
     width: 49%;
     height: 75vh;
+
 
 }
 
@@ -1163,7 +1134,7 @@ body.dark .div3 .card2 a {
     background-color: rgba(221, 221, 221);
 }
 
-body.dark .aall .a:hover{
+body.dark .aall .a:hover {
     background-color: rgb(50, 50, 50);
     color: rgb(241, 241, 241);
 }
@@ -1184,15 +1155,9 @@ body.dark .aall .a:hover{
     color: rgb(231, 231, 231);
 }
 
-body.dark .aall .a2:hover{
+body.dark .aall .a2:hover {
     background-color: rgb(50, 50, 50);
     color: rgb(241, 241, 241);
-}
-
-.types .box {
-    width: 49%;
-    height: 75vh;
-    border-radius: 10px;
 }
 
 footer {
@@ -1235,13 +1200,13 @@ footer {
 }
 
 
-.footer-links{
+.footer-links {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 20px;
     margin: auto;
-    padding: 20px 20px 50px ;
+    padding: 20px 20px 50px;
     margin-top: 40px;
 }
 
@@ -1249,11 +1214,11 @@ footer {
     flex: 1 1 150px;
     display: flex;
     flex-direction: column;
-    margin-bottom: auto ;
+    margin-bottom: auto;
     width: 300px;
     padding: 0px 10px;
     border-radius: 10px;
-    
+
 }
 
 .footer-column h4 {
@@ -1270,7 +1235,7 @@ body.dark .footer-column h4 {
     text-decoration: none;
     color: #aaa;
     font-size: 16px;
-    font-style: 400 ;
+    font-style: 400;
     margin-bottom: 22px;
     transition: color 0.3s;
 }
@@ -1286,26 +1251,11 @@ body.dark .footer-column a {
 body.dark .footer-column a:hover {
     color: rgb(0, 0, 0);
 }
-}
-
-
-@media all and (min-width: 481px) and (max-width: 768px) {
-
-    .div1 {
-        height: 1400px;
-    }
 
     .div2{
         display: none;
     }
 
-    .fixed {
-        border: 10px solid rgb(255, 255, 255);
-    }
-
-    .fixed .header {
-        background-color: rgb(160, 0, 0);
-    }
 
     header .logo a {
         font-size: 50px;
@@ -1349,7 +1299,7 @@ body.dark .footer-column a:hover {
         font-size: 40px;
         padding: 15px 30px;
         background-color: rgb(255, 255, 255);
-        transform: translate(2px, -665px);
+        transform: translate(0px, 45px);
     }
 
     .div1 p::before {
