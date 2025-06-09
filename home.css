@@ -864,6 +864,9 @@ body.dack header button::after {
     border-bottom-right-radius: 30px;
 }
 
+.div2 {
+    display: none;
+}
 
 .div3 {
     top: 0px;
