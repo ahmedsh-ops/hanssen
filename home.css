@@ -281,7 +281,6 @@ body.dark .eme1 .name2 {
     font-size: 16px;
     font-weight: 500;
     width: 80%;
-    line-height: 25px;
 }
 
 .eme1 .ime {
@@ -864,9 +863,6 @@ body.dack header button::after {
     border-bottom-right-radius: 30px;
 }
 
-.div2 {
-    display: none;
-}
 
 .div3 {
     top: 0px;
@@ -1251,7 +1247,7 @@ body.dark .footer-column a:hover {
 }
 
 
-@media all and (min-width: 0px) and (max-width: 768px) {
+@media all and (min-width: 0px) and (max-width: 1000px) {
 
     .div1 {
         height: 1400px;
