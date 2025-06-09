@@ -1375,6 +1375,10 @@ body.dark .footer-column a:hover {
         height: 60vh;
     }
 
+    .types .box p{
+        display: none;
+    }
+
     .types .box h3::after {
 
         top: 65px;
