@@ -18,27 +18,38 @@
         <div class="div1"
             style="background-image: url('https://framerusercontent.com/images/JXcXgX9XFX6giqsSzYIPYdR4oE.webp?scale-down-to=2048');">
             <div class="home1">
-                <div class="fixed" >
+                <div class="fixed">
                     <header>
                         <nav>
-                            <div class="logo">
-                                <a class="transition-link" href="home.html">hanssen.</a>
-                            </div>
-                            <ul id="menu">
-                                <li><a href="#home">Work</a></li>
-                                <li><a href="#about">About</a></li>
-                                <li><a href="#pro">Blog</a></li>
-                                <li><a href="#contact">Contact</a></li>
+                            <div class="ww">
+                                <div class="logo" style="display: flex; align-items: center; ">
+                                    <a class="transition-link" href="home.html">hanssen.</a>
 
-                            </ul>
-                            <button type="button" onclick="toggleTheme()">
-                                <div class="toggle"></div>
-                            </button>
+                                </div>
+                                <ul id="menu">
+                                    <li><a href="#home">Work</a></li>
+                                    <li><a href="#about">About</a></li>
+                                    <li><a href="#pro">Blog</a></li>
+                                    <li><a href="#contact">Contact</a></li>
+
+                                </ul>
+
+                                <button type="button" onclick="toggleTheme()">
+                                    <div class="toggle"></div>
+                                </button>
+                            </div>
+
+                            <div class="responsive">
+
+                                <p onclick="toggleMenu()">Menu</p>
+                            </div>
                         </nav>
                     </header>
                 </div>
 
-                <p>Selected Work</p>
+                <div class="ss">
+                    <p>Selected Work</p>
+                </div>
 
             </div>
         </div>
@@ -56,10 +67,10 @@
                                 class="ime">
                         </div>
                         <div class="title">
-                            <p class="p1" style="font-family: 'Poppins', sans-serif; font-weight: 500; margin-bottom: -10px;">John
+                            <p class="p1"
+                                style="font-family: 'Poppins', sans-serif; font-weight: 500; margin-bottom: -10px;">John
                                 Doe</p>
-                            <p class="p2"
-                                style="font-family: 'Poppins', sans-serif; font-weight: 400; color: gray;">
+                            <p class="p2" style="font-family: 'Poppins', sans-serif; font-weight: 400; color: gray;">
                                 Front End Developer</p>
                         </div>
                     </div>
@@ -110,7 +121,7 @@
             <div class="Projects">
                 <div class="types">
                     <a href="prodect1.html" class="box hidden1 transition-link"
-                        style=" border-radius: 15px; background-image: url(https://framerusercontent.com/images/smOLLHxUUE1fuwAoGnJlQVmY0.webp?scale-down-to=2048); background-repeat: no-repeat ; background-size: cover; background-position: center ;  ">
+                        style=" border-radius: 15px; background-image: url(https://framerusercontent.com/images/smOLLHxUUE1fuwAoGnJlQVmY0.webp?scale-down-to=2048); background-repeat: no-repeat ; background-size: cover; background-position-x: center ; background-position-y: end ;  ">
                         <h3>Beige</h3>
                         <p></p>
                     </a>
@@ -209,7 +220,8 @@
                                 class="ime">
                         </div>
                         <div class="title">
-                            <p class="p1" style="font-family: 'Poppins', sans-serif; font-weight: 500; margin-bottom: -10px;">John
+                            <p class="p1"
+                                style="font-family: 'Poppins', sans-serif; font-weight: 500; margin-bottom: -10px;">John
                                 Doe</p>
                             <p class="p2"
                                 style="font-family: 'Poppins', sans-serif; font-size: 12px; font-weight: 400; color: gray;">
@@ -254,6 +266,17 @@
                     document.body.classList.add('dark');
                 }
             });
+
+            let menuList = document.getElementById("menu")
+            menuList.style.maxHeight = "0px";
+
+            function toggleMenu() {
+                if (menuList.style.maxHeight == "0px") {
+                    menuList.style.maxHeight = "300px";
+                } else {
+                    menuList.style.maxHeight = "0px";
+                }
+            }
         </script>
 </body>
 
