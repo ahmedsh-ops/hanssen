@@ -1,0 +1,161 @@
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .div1 {
+        height: 1400px;
+    }
+
+    .div2{
+        display: none;
+    }
+
+    .fixed {
+        border: 10px solid rgb(255, 255, 255);
+    }
+
+    .fixed .header {
+        background-color: rgb(160, 0, 0);
+    }
+
+    header .logo a {
+        font-size: 50px;
+    }
+
+    header nav ul li a {
+        font-size: 30px;
+    }
+
+    header button {
+        width: 80px;
+        height: 40px;
+    }
+
+    header button .toggle {
+        width: 30px;
+        height: 30px;
+    }
+
+    header::after {
+        top: 47px;
+        left: -19px;
+        width: 40PX;
+        height: 40px;
+        border-top: 19px solid #ffffff;
+        border-left: 19px solid #ffffff;
+        border-top-left-radius: 40px;
+    }
+
+    header::before {
+        top: -19px;
+        left: 740px;
+        width: 40PX;
+        height: 40px;
+        border-top: 19px solid #ffffff;
+        border-left: 19px solid #ffffff;
+        border-top-left-radius: 40px;
+    }
+
+    .div1 .home1 p {
+        font-size: 40px;
+        padding: 15px 30px;
+        background-color: rgb(255, 255, 255);
+        transform: translate(2px, -665px);
+    }
+
+    .div1 p::before {
+        top: 40px;
+        left: -40px;
+        width: 40PX;
+        height: 30px;
+        border-right: 10px solid #ffffff;
+        border-bottom: 10px solid #ffffff;
+    }
+
+    .eme1 .name1 {
+        margin: 60px auto 0px;
+        width: 90%;
+        height: 150px;
+    }
+
+    .eme1 .ime , .eme .ime {
+        width: 170px;
+        height: 170px;
+    }
+
+    .title .p1 {
+        margin-bottom: -10px;
+        font-size: 70px;
+    }
+
+    .title .p2 {
+        font-size: 30px;
+    }
+
+    .eme1 .name2 {
+        margin: 0px auto;
+    }
+
+    .eme1 .name2 p {
+        font-family: 'Poppins', sans-serif;
+        padding: 0px 20px;
+        font-weight: 400;
+        font-size: 45px;
+    }
+
+    .card1 .eme1 {
+        width: 100%;
+        height: 700px;
+    }
+
+    .card1 .eme2 {
+        display: none;
+    }
+
+    .div3 .card2 {
+        height: 150px;
+    }
+
+    .div3 .card2 a,
+    .div3 .card2 p {
+        font-size: 40px;
+    }
+
+    .types a {
+        font-size: 40px;
+    }
+
+    .types {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .types .box {
+        width: 99%;
+        height: 60vh;
+    }
+
+    .types .box h3::after {
+
+        top: 65px;
+        left: -9px;
+    }
+
+    .div3 .card4 .a1,
+    .aall .a2 {
+        height: 80px;
+        font-size: 35px;
+    }
+
+    .aall a {
+        height: 80px;
+        font-size: 30px;
+    }
+
+    .footer-column h4{
+        font-size: 44px;
+    }
+
+    .footer-column a{
+        font-size: 38px;
+    }
+}
