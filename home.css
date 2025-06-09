@@ -665,6 +665,7 @@ body.dark {
     background-position-x: center;
     background-position-y: END;
     background-repeat: no-repeat;
+    position: relative;
     width: 100vw;
     border-radius: 25px;
     height: 1209px;
