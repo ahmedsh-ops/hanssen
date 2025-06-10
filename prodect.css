@@ -821,13 +821,13 @@ body.dark .footer-column a:hover {
     }
 
     body.dark header .ww::after {
-        content: "";
+        /* content: "";
         position: absolute;
         top: 77px;
         left: -11px;
         width: 30PX;
         height: 30px;
-        background-color: transparent;
+        background-color: transparent; */
         border-top: 11px solid #000000;
         border-left: 11px solid #000000;
         border-top-left-radius: 40px;
@@ -835,13 +835,13 @@ body.dark .footer-column a:hover {
     }
 
     body.dark header .ww::before {
-        content: "";
+       /*  content: "";
         position: absolute;
         top: 4px;
         left: 438Px;
         width: 30PX;
         height: 30px;
-        background-color: transparent;
+        background-color: transparent; */
         border-top: 11px solid #000000;
         border-left: 11px solid #000000;
         border-top-left-radius: 40px;
