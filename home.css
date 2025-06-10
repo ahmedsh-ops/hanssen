@@ -903,27 +903,27 @@
     .div1 .home1 nav p::after {
         content: "";
         position: absolute;
-        top: -11px;
-        right: 129px;
+        top: -14px;
+        right: 125px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
-        border-top: 11px solid #ffffff;
-        border-right: 11px solid #ffffff;
-        border-top-right-radius: 40px;
+        border-top: 15px solid #ffffff;
+        border-right: 15px solid #ffffff;
+        border-top-right-radius: 50px;
     }
 
     .div1 .home1 nav p::before {
         content: "";
         position: absolute;
-        top: 53px;
-        right: -11px;
+        top: 50px;
+        right: -14px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
-        border-top: 12px solid #ffffff;
-        border-right: 12px solid #ffffff;
-        border-top-right-radius: 40px;
+        border-top: 15px solid #ffffff;
+        border-right: 15px solid #ffffff;
+        border-top-right-radius: 50px;
     }
 
 
