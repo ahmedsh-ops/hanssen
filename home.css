@@ -974,13 +974,13 @@
     .div1 .ss p::before {
         content: "";
         position: absolute;
-        top: 17px;
+        top: 0px;
         right: 160px;
         width: 20PX;
         height: 20px;
         background-color: transparent;
-        border-bottom: 10px solid #c51e1e;
-        border-right: 10px solid #bb0f0f;
+        border-bottom: 11px solid #c51e1e;
+        border-right: 11px solid #bb0f0f;
         border-bottom-right-radius: 40px;
     }
 
@@ -1416,12 +1416,12 @@
     }
 
     .div1 .ss p::before {
-        top: 40px;
+        top: 30px;
         left: -40px;
         width: 40PX;
-        height: 30px;
-        border-right: 10px solid #ffffff;
-        border-bottom: 10px solid #ffffff;
+        height: 40px;
+        border-right: 12px solid #ffffff;
+        border-bottom: 12px solid #ffffff;
     }
 
     .eme1 .name1 {
