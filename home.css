@@ -930,7 +930,7 @@
         content: "";
         position: absolute;
         top: -5px;
-        right: 124px;
+        right: 175px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
@@ -942,13 +942,13 @@
     .div1 .home1 nav h5::before {
         content: "";
         position: absolute;
-        top: 50px;
+        top: 60px;
         right: 5px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
-        border-top: 15px solid #ffffff;
-        border-right: 15px solid #ffffff;
+        border-top: 15px solid #d62f2f;
+        border-right: 15px solid #ff0101;
         border-top-right-radius: 50px;
     }
 
