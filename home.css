@@ -850,7 +850,7 @@
 
     nav ul {
         position: absolute;
-        top: 88px;
+        top: 75px;
         left: 0;
         right: 0;
         flex-direction: column;
@@ -864,15 +864,19 @@
         transition: all 1s;
     }
 
+    body.dark nav ul {
+        background: rgb(0, 0, 0);
+    }
+
     nav ul li {
-        padding: 20px;
+        padding: 30px;
     }
 
     nav ul li a {
         text-decoration: none;
         font-family: 'Poppins', sans-serif;
         color: #000000;
-        font-size: 18px;
+        font-size: 22px;
         font-weight: 500;
     }
 
