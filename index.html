@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>VME</title>
+    <title>hanssen.</title>
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -277,6 +277,26 @@
                     menuList.style.maxHeight = "0px";
                 }
             }
+
+            window.addEventListener("DOMContentLoaded", () => {
+    // Fade-in عند فتح الصفحة
+    document.body.classList.add("fade-in");
+
+    // Fade-out عند الضغط على اللينكات
+    document.querySelectorAll(".transition-link").forEach(link => {
+        link.addEventListener("click", function (e) {
+            e.preventDefault();
+            const href = this.getAttribute("href");
+
+            document.body.classList.remove("fade-in");
+            document.body.classList.add("fade-out");
+
+            setTimeout(() => {
+                window.location.href = href;
+            }, 500);
+        });
+    });
+});
         </script>
 </body>
 
