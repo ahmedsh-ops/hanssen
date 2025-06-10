@@ -929,36 +929,36 @@
     .div1 .home1 nav h5::after {
         content: "";
         position: absolute;
-        top: -14px;
-        right: 125px;
+        top: -5px;
+        right: 145px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
-        border-top: 15px solid #612727;
-        border-right: 15px solid #410e0e;
+        border-top: 15px solid #ffffff;
+        border-right: 15px solid #ffffff;
         border-top-right-radius: 50px;
     }
 
     .div1 .home1 nav h5::before {
         content: "";
         position: absolute;
-        top: 50px;
-        right: -14px;
+        top: 60px;
+        right: 5px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
-        border-top: 15px solid #9b2d2d;
-        border-right: 15px solid #461717;
+        border-top: 15px solid #ffffff;
+        border-right: 15px solid #ffffff;
         border-top-right-radius: 50px;
     }
 
-   /*  body.dark .div1 .home1 nav h5::after,
+    body.dark .div1 .home1 nav h5::after,
     body.dark .div1 .home1 nav h5::before {
         border-top: 15px solid #000000;
         border-right: 15px solid #000000;
         
-    } */
-    body.dark .div1 .home1 nav h5::after {
+    }
+   /*  body.dark .div1 .home1 nav h5::after {
         content: "";
         position: absolute;
         top: -5px;
@@ -982,7 +982,7 @@
         border-top: 15px solid #000000;
         border-right: 15px solid #000000;
         border-top-right-radius: 50px;
-    }
+    } */
 
 
 
