@@ -925,7 +925,7 @@ body.fade-out {
     .div1 .home1 nav p::after {
         content: "";
         position: absolute;
-        top: -5px;
+        top: -14px;
         right: 125px;
         width: 40PX;
         height: 40px;
@@ -939,7 +939,7 @@ body.fade-out {
         content: "";
         position: absolute;
         top: 50px;
-        right: -4px;
+        right: -14px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
