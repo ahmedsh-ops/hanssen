@@ -1409,6 +1409,10 @@ body.dark .footer-column a:hover {
         border-right: 12px solid #ffffff;
         border-bottom: 12px solid #ffffff;
     }
+  
+    .eme1 .title p{
+        font-size: 60px;
+    }
 
     .eme1 .name1 {
         margin: 60px auto 0px;
@@ -1422,14 +1426,7 @@ body.dark .footer-column a:hover {
         height: 170px;
     }
 
-    .title .p1 {
-        margin-bottom: -10px;
-        font-size: 70px;
-    }
-
-    .title .p2 {
-        font-size: 30px;
-    }
+    
 
     .eme1 .name2 {
         margin: 0px auto;
@@ -1439,7 +1436,7 @@ body.dark .footer-column a:hover {
         font-family: 'Poppins', sans-serif;
         padding: 0px 20px;
         font-weight: 400;
-        font-size: 45px;
+        font-size: 60px;
     }
 
     .card1 .eme1 {
@@ -1455,7 +1452,7 @@ body.dark .footer {
 
 .card2 .hidden {
     width: 100%;
-    height: 120vh;
+    height: 100vh;
     background-position-y: end;
     background-position-x: center;
     background-size: cover;
@@ -1486,9 +1483,9 @@ body.dark .footer {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 20px;
-    width: 70px;
-    height: 35px;
+    font-size: 50px;
+    width: 150px;
+    height: 70px;
     border-radius: 5px;
 }
 
@@ -1504,7 +1501,7 @@ body.dark .types .tt .Next {
 }
 
 .types .yy .view {
-    font-size: 30px ;
+    font-size: 50px ;
     font-family: 'Poppins', sans-serif;
     text-decoration: underline;
 }
@@ -1516,7 +1513,7 @@ body.dark .types .tt .view {
 }
 
 .tt .yy .titl {
-    font-size: 20px;
+    font-size: 50px;
 }
  
     .types a {
