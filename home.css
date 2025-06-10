@@ -844,7 +844,7 @@
         background-color: #ffffff;
         transform: translate(0px , -34px);
         margin-left: -20px;
-        border-radius: 0px 0px 20px ;
+        border-radius: 0px 0px 40px ;
         padding: 0px 10px;
     }
 
@@ -979,8 +979,6 @@
         width: 20PX;
         height: 20px;
         background-color: transparent;
-        border-bottom: 11px solid #c51e1e;
-        border-right: 11px solid #bb0f0f;
         border-bottom-right-radius: 40px;
     }
 
