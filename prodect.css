@@ -998,7 +998,7 @@ body.dark .footer-column a:hover {
     }
 
     .div1 .home1 .ss  p {
-        font-size: 20px;
+        font-size: 40px;
         font-weight: 400;
         font-family: 'Poppins', sans-serif;
         transform: translate(1px, 304px);
@@ -1070,7 +1070,7 @@ body.dark .footer-column a:hover {
     .eme2 .test {
         display: flex;
         height: 90px;
-        font-size: 70px;
+        font-size: 60px;
         align-items: center;
         justify-content: space-between;
         background-color: rgb(241, 241, 241);
