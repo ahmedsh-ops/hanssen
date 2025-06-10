@@ -9,17 +9,16 @@
         padding: 0px;
         background-color: rgb(255, 255, 255);
         opacity: 0;
-    transition: opacity 4s ease;
-}
-
+        transition: opacity 4s ease;
+    }
 
     body.fade-in {
-    opacity: 1;
-}
+        opacity: 1;
+    }
 
-body.fade-out {
-    opacity: 0;
-}
+    body.fade-out {
+        opacity: 0;
+    }
 
     body::-webkit-scrollbar {
         display: none;
@@ -145,22 +144,20 @@ body.fade-out {
         padding: 0px 20px;
     }
 
-    nav .ww{
+    nav .ww {
         display: flex;
-        justify-content: space-between ;
+        justify-content: space-between;
         align-items: center;
         background-color: #ffffff;
         margin-left: -20px;
-        border-radius: 0px 0px 20px ;
+        border-radius: 0px 0px 20px;
         padding: 0px 10px;
     }
-    body.dark nav .ww{
-        background-color: #000000;
-    }
+
     .div1 header nav ul {
         display: flex;
         list-style: none;
-        margin-top: 0px;
+        margin-top: 15px;
         gap: 20px;
     }
 
@@ -697,17 +694,17 @@ body.fade-out {
         padding: 0px;
         background-color: rgb(255, 255, 255);
         opacity: 0;
-    transition: opacity 4s ease;
-}
-
+        transition: opacity 4s ease;
+    }
 
     body.fade-in {
-    opacity: 1;
-}
+        opacity: 1;
+    }
 
-body.fade-out {
-    opacity: 0;
-}
+    body.fade-out {
+        opacity: 0;
+    }
+
 
     body.dark {
         background-color: #000000;
@@ -731,8 +728,10 @@ body.fade-out {
         height: 1400px;
     }
 
+    /* 
+
     body.dark header::after,
-    body.dark header::before,
+    body.dark header::before, */
     body.dark .types .box h3::before,
     body.dark .types .box h3::after {
         border-top: 9px solid #000000;
@@ -750,7 +749,7 @@ body.fade-out {
         border-right: 9px solid #000000;
     }
 
-    body.dark .div1 .home1  p,
+    body.dark .div1 .home1 p,
     body.dark header nav ul li a,
     body.dark header .logo a,
     body.dark .eme1 .name1,
@@ -783,13 +782,13 @@ body.fade-out {
 
     }
 
-    header .logo{
+    header .logo {
         border-radius: 0px 0px 25px 0px;
-        margin: 0px 0px 0px -20px;
-        padding: 0px 20px 8px 20px;
+        margin: 0px 0px 0px -10px;
+        padding: 0px 10px 8px 20px;
     }
 
-    body.dark header nav .ww{
+    body.dark header nav .ww {
         background-color: #000000;
     }
 
@@ -810,7 +809,7 @@ body.fade-out {
         background-color: transparent;
         border-top: 11px solid #ffffff;
         border-left: 11px solid #ffffff;
-        border-top-left-radius: 40px;
+        border-top-left-radius: 50px;
     }
 
     header .ww::before {
@@ -823,10 +822,10 @@ body.fade-out {
         background-color: transparent;
         border-top: 11px solid #ffffff;
         border-left: 11px solid #ffffff;
-        border-top-left-radius: 40px;
+        border-top-left-radius: 50px;
     }
-     
-    body.dark header .ww::after{
+
+    body.dark header .ww::after {
         content: "";
         position: absolute;
         top: 77px;
@@ -837,8 +836,9 @@ body.fade-out {
         border-top: 11px solid #000000;
         border-left: 11px solid #000000;
         border-top-left-radius: 40px;
-    
+
     }
+
     body.dark header .ww::before {
         content: "";
         position: absolute;
@@ -851,6 +851,7 @@ body.fade-out {
         border-left: 11px solid #000000;
         border-top-left-radius: 40px;
     }
+
     header nav {
         display: flex;
         width: 100%;
@@ -859,14 +860,14 @@ body.fade-out {
         padding: 0px 20px;
     }
 
-    nav .ww{
+    nav .ww {
         display: flex;
         align-items: center;
         justify-self: flex-end;
         background-color: #ffffff;
-        transform: translate(0px , -34px);
+        transform: translate(0px, -34px);
         margin-left: -20px;
-        border-radius: 0px 0px 40px ;
+        border-radius: 0px 0px 35px;
         padding: 0px 10px;
     }
 
@@ -909,9 +910,10 @@ body.fade-out {
         display: block;
         transition: all 1s;
     }
+
     .div1 .home1 nav p {
         font-size: 40px;
-        transform: translate( 10px , -40px);
+        transform: translate(10px, -40px);
         cursor: pointer;
         font-weight: 400;
         font-family: 'Poppins', sans-serif;
@@ -948,11 +950,33 @@ body.fade-out {
         border-top-right-radius: 50px;
     }
 
-    body.dark .div1 .home1 nav p::after,
-    body.dark .div1 .home1 nav p::before {
+    body.dark .div1 .home1 nav p::after {
+        content: "";
+        position: absolute;
+        top: -5px;
+        right: 124px;
+        width: 40PX;
+        height: 30px;
+        background-color: transparent;
         border-top: 15px solid #000000;
         border-right: 15px solid #000000;
+        border-top-right-radius: 50px;
     }
+
+    body.dark .div1 .home1 nav p::before {
+        content: "";
+        position: absolute;
+        top: 50px;
+        right: -4px;
+        width: 40PX;
+        height: 40px;
+        background-color: transparent;
+        border-top: 15px solid #000000;
+        border-right: 15px solid #000000;
+        border-top-right-radius: 50px;
+    }
+
+
 
     header button {
         width: 40px;
@@ -997,7 +1021,7 @@ body.fade-out {
         border-radius: 50%;
     }
 
-    .div1 .home1 .ss  p {
+    .div1 .home1 .ss p {
         font-size: 20px;
         font-weight: 400;
         font-family: 'Poppins', sans-serif;
@@ -1031,6 +1055,8 @@ body.fade-out {
         width: 20PX;
         height: 20px;
         background-color: transparent;
+        border-bottom: 11px solid #c51e1e;
+        border-right: 11px solid #bb0f0f;
         border-bottom-right-radius: 40px;
     }
 
@@ -1466,12 +1492,12 @@ body.fade-out {
     }
 
     .div1 .ss p::before {
-        top: 30px;
-        left: -40px;
+        top: 41px;
+        left: -41px;
         width: 40PX;
-        height: 40px;
-        border-right: 12px solid #ffffff;
-        border-bottom: 12px solid #ffffff;
+        height: 30px;
+        border-right: 11px solid #ffffff;
+        border-bottom: 11px solid #ffffff;
     }
 
     .eme1 .name1 {
