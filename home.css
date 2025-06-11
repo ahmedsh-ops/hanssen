@@ -73,7 +73,7 @@
     body.dark .div1 header,
     body.dark .div1 .home1 .ss p,
     body.dark .types .box h3,
-     body.dark nav .ww{
+    body.dark nav .ww {
         background-color: rgb(0, 0, 0);
     }
 
@@ -157,7 +157,8 @@
 
     .div1 header nav ul {
         display: flex;
-        list-style: none;margin-top: -4px;
+        list-style: none;
+        margin-top: -4px;
         gap: 20px;
     }
 
@@ -801,7 +802,7 @@
         font-weight: 300;
     }
 
-   header .ww::after {
+    header .ww::after {
         content: "";
         position: absolute;
         top: 89px;
@@ -1576,13 +1577,13 @@
         font-size: 38px;
     }
 
-    *{
+    * {
         font-weight: 300;
         font-family: 'Poppins', sans-serif;
     }
 }
 
-*{
-        font-weight: 300;
-        font-family: 'Poppins', sans-serif;
-    }
+* {
+    font-weight: 300;
+    font-family: 'Poppins', sans-serif;
+}
