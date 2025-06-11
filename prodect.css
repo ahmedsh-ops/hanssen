@@ -801,7 +801,7 @@
         text-decoration: none;
         color: rgb(0, 0, 0);
         font-family: 'Poppins', sans-serif;
-        font-weight: 500;
+        font-weight: 400;
     }
 
     header .ww::after {
@@ -921,7 +921,7 @@
     .div1 .home1 nav h5 {
         font-size: 60px;
         cursor: pointer;
-        font-weight: 400;
+        font-weight: 300;
         font-family: 'Poppins', sans-serif;
         background-color: #ffffff;
         border-bottom-left-radius: 30px;
