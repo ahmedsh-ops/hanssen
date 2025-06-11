@@ -1261,7 +1261,7 @@
         border-radius: 15px;
         color: rgb(255, 255, 255);
         font-family: 'Poppins', sans-serif;
-        font-weight: 500;
+        font-weight: 300;
         display: flex;
         padding: 0px 10px;
     }
@@ -1321,7 +1321,7 @@
         text-decoration: none;
         color: #aaa;
         font-size: 16px;
-        font-style: 400;
+        font-weight: 300;
         margin-bottom: 22px;
         transition: color 0.3s;
     }
@@ -1543,5 +1543,9 @@
 
     .footer-column a {
         font-size: 38px;
+    }
+
+    *{
+        font-weight: 300;
     }
 }
