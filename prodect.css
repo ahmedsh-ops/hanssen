@@ -13,7 +13,7 @@
         padding: 0px;
         background-color: rgb(255, 255, 255);
         opacity: 0;
-        transition:  4s ease;
+        transition:  3s ease;
     }
 
     body.fade-in {
@@ -712,7 +712,7 @@
         padding: 0px;
         background-color: rgb(255, 255, 255);
         opacity: 0;
-        transition: opacity 4s ease;
+        transition: opacity 3s ease;
     }
 
     body.fade-in {
