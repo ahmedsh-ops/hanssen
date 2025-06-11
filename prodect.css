@@ -815,27 +815,27 @@
     header .ww::after {
         content: "";
         position: absolute;
-        top: 89px;
-        left: -11px;
-        width: 30PX;
-        height: 30px;
+        top: 85px;
+        left: -14px;
+        width: 40PX;
+        height: 40px;
         background-color: transparent;
-        border-top: 11px solid #ffffff;
-        border-left: 11px solid #ffffff;
-        border-top-left-radius: 40px;
+        border-top: 15px solid #ffffff;
+        border-left: 15px solid #ffffff;
+        border-top-left-radius: 50px;
     }
 
     header .ww::before {
         content: "";
         position: absolute;
-        top: -7px;
-        left: 478Px;
-        width: 30PX;
-        height: 30px;
+        top: -11px;
+        left: 475Px;
+        width: 40PX;
+        height: 40px;
         background-color: transparent;
-        border-top: 11px solid #ffffff;
-        border-left: 11px solid #ffffff;
-        border-top-left-radius: 40px;
+        border-top: 15px solid #ffffff;
+        border-left: 14px solid #ffffff;
+        border-top-left-radius: 60px;
     }
 
     body.dark header .ww::after {
@@ -848,7 +848,7 @@
         background-color: transparent; */
         border-top: 11px solid #000000;
         border-left: 11px solid #000000;
-        border-top-left-radius: 40px;
+        border-top-left-radius: 50px;
 
     }
 
@@ -1374,25 +1374,7 @@
         height: 40px;
     }
 
-    header::after {
-        top: 47px;
-        left: -19px;
-        width: 40PX;
-        height: 40px;
-        border-top: 19px solid #eb0000;
-        border-left: 19px solid #ffffff;
-        border-top-left-radius: 40px;
-    }
-
-    header::before {
-        top: -19px;
-        left: 740px;
-        width: 40PX;
-        height: 40px;
-        border-top: 19px solid #ffffff;
-        border-left: 19px solid #ffffff;
-        border-top-left-radius: 40px;
-    }
+    
 
     .div1 .home1 .ss p {
         font-size: 60px;
