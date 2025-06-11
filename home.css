@@ -62,6 +62,8 @@
         border-left: 5px solid rgb(0, 0, 0);
     }
 
+    body.dark .div1 header::after,
+    body.dark .div1 header::before,
     body.dark .types .box h3::before,
     body.dark .types .box h3::after {
         border-top: 9px solid #000000;
@@ -81,7 +83,7 @@
         border-right: 9px solid #000000;
     }
 
-    body.dark .div1 .home1 p,
+    body.dark .div1 .home1 .ss p,
     body.dark .div1 header nav ul li a,
     body.dark .div1 header .logo a,
     body.dark .eme1 .name1,
@@ -226,11 +228,11 @@
     }
 
     .div1 .home1 .ss p {
-        font-size: 15px;
+        font-size: 20px;
         font-weight: 400;
         background-color: #ffffff;
         border-top-left-radius: 30px;
-        bottom: -15px;
+        bottom: -20px;
         right: 0px;
         position: absolute;
         padding: 10px 20px;
@@ -252,8 +254,8 @@
     .div1 .ss p::before {
         content: "";
         position: absolute;
-        top: 17px;
-        right: 117.2px;
+        top: 23px;
+        right: 148.2px;
         width: 20PX;
         height: 20px;
         background-color: transparent;
