@@ -255,7 +255,7 @@
         content: "";
         position: absolute;
         top: 23px;
-        right: 148.2px;
+        right: 162px;
         width: 20PX;
         height: 20px;
         background-color: transparent;
@@ -1582,3 +1582,8 @@
         font-family: 'Poppins', sans-serif;
     }
 }
+
+*{
+        font-weight: 300;
+        font-family: 'Poppins', sans-serif;
+    }

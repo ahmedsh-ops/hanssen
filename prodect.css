@@ -1,3 +1,7 @@
+*{
+        font-weight: 300;
+        font-family: 'Poppins', sans-serif;
+    }
 @media all and (min-width: 1280px) and (max-width: 11111px) {
     * {
         box-sizing: border-box;
@@ -228,12 +232,12 @@
         transition: all 1s;
     }
 
-    .div1 .home1 p {
-        font-size: 15px;
+    .div1 .home1 .ss p {
+        font-size: 20px;
         font-weight: 400;
         background-color: #ffffff;
         border-top-left-radius: 30px;
-        bottom: -15px;
+        bottom: -25px;
         right: 0px;
         position: absolute;
         padding: 10px 20px;
@@ -1547,5 +1551,11 @@
 
     *{
         font-weight: 300;
+        font-family: 'Poppins', sans-serif;
     }
 }
+
+*{
+        font-weight: 300;
+        font-family: 'Poppins', sans-serif;
+    }
