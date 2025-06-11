@@ -15,6 +15,7 @@
 
 <body>
     <div class="home">
+        <div id="dot"></div>
         <div class="div1"
             style="background-image: url('https://framerusercontent.com/images/JXcXgX9XFX6giqsSzYIPYdR4oE.webp?scale-down-to=2048');">
             <div class="home1">
@@ -67,8 +68,7 @@
                                 class="ime">
                         </div>
                         <div class="title">
-                            <p class="p1"
-                                style="font-family: 'Poppins', sans-serif;  margin-bottom: -10px;">John
+                            <p class="p1" style="font-family: 'Poppins', sans-serif;  margin-bottom: -10px;">John
                                 Doe</p>
                             <p class="p2" style="font-family: 'Poppins', sans-serif;  color: gray;">
                                 Front End Developer</p>
@@ -220,11 +220,9 @@
                                 class="ime">
                         </div>
                         <div class="title">
-                            <p class="p1"
-                                style="font-family: 'Poppins', sans-serif;  margin-bottom: -10px;">John
+                            <p class="p1" style="font-family: 'Poppins', sans-serif;  margin-bottom: -10px;">John
                                 Doe</p>
-                            <p class="p2"
-                                style="font-family: 'Poppins', sans-serif; color: gray;">
+                            <p class="p2" style="font-family: 'Poppins', sans-serif; color: gray;">
                                 Front End Developer</p>
                         </div>
                     </div>
@@ -279,24 +277,32 @@
             }
 
             window.addEventListener("DOMContentLoaded", () => {
-    // Fade-in عند فتح الصفحة
-    document.body.classList.add("fade-in");
+                // Fade-in عند فتح الصفحة
+                document.body.classList.add("fade-in");
 
-    // Fade-out عند الضغط على اللينكات
-    document.querySelectorAll(".transition-link").forEach(link => {
-        link.addEventListener("click", function (e) {
-            e.preventDefault();
-            const href = this.getAttribute("href");
+                // Fade-out عند الضغط على اللينكات
+                document.querySelectorAll(".transition-link").forEach(link => {
+                    link.addEventListener("click", function (e) {
+                        e.preventDefault();
+                        const href = this.getAttribute("href");
 
-            document.body.classList.remove("fade-in");
-            document.body.classList.add("fade-out");
+                        document.body.classList.remove("fade-in");
+                        document.body.classList.add("fade-out");
 
-            setTimeout(() => {
-                window.location.href = href;
-            }, 500);
-        });
-    });
-});
+                        setTimeout(() => {
+                            window.location.href = href;
+                        }, 500);
+                    });
+                });
+            });
+
+            const dot = document.getElementById("dot");
+
+            window.addEventListener("mousemove", function (event) {
+                const x = event.clientX;
+                const y = event.clientY;
+                dot.style.transform = `translate(${x - 6}px, ${y - 6}px)`; // -6 علشان النقطة تبقى وسط المؤشر
+            });
         </script>
 </body>
 
