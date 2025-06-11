@@ -857,13 +857,6 @@
     }
 
     body.dark header .ww::after {
-        /* content: "";
-        position: absolute;
-        top: 77px;
-        left: -11px;
-        width: 30PX;
-        height: 30px;
-        background-color: transparent; */
         border-top: 15px solid #000000;
         border-left: 15px solid #000000;
         border-top-left-radius: 50px;
@@ -871,16 +864,9 @@
     }
 
     body.dark header .ww::before {
-        /*  content: "";
-        position: absolute;
-        top: 4px;
-        left: 438Px;
-        width: 30PX;
-        height: 30px;
-        background-color: transparent; */
         border-top: 15px solid #000000;
         border-left: 14px solid #000000;
-        border-top-left-radius: 40px;
+        border-top-left-radius: 60px;
     }
 
     header nav {
