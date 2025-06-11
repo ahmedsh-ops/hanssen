@@ -847,7 +847,7 @@
         content: "";
         position: absolute;
         top: -11px;
-        left: 465Px;
+        left: 475Px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
@@ -864,8 +864,8 @@
         width: 30PX;
         height: 30px;
         background-color: transparent; */
-        border-top: 11px solid #000000;
-        border-left: 11px solid #000000;
+        border-top: 15px solid #000000;
+        border-left: 15px solid #000000;
         border-top-left-radius: 50px;
 
     }
@@ -878,8 +878,8 @@
         width: 30PX;
         height: 30px;
         background-color: transparent; */
-        border-top: 11px solid #000000;
-        border-left: 11px solid #000000;
+        border-top: 15px solid #000000;
+        border-left: 14px solid #000000;
         border-top-left-radius: 40px;
     }
 
