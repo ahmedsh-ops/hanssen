@@ -62,8 +62,6 @@
         border-left: 5px solid rgb(0, 0, 0);
     }
 
-    body.dark .div1 header::after,
-    body.dark .div1 header::before,
     body.dark .types .box h3::before,
     body.dark .types .box h3::after {
         border-top: 9px solid #000000;
@@ -71,14 +69,14 @@
     }
 
     body.dark .div1 header,
-    body.dark .div1 .home1 p,
+    body.dark .div1 .home1 .ss p,
     body.dark .types .box h3,
      body.dark nav .ww{
         background-color: rgb(0, 0, 0);
     }
 
-    body.dark .div1 p::after,
-    body.dark .div1 p::before {
+    body.dark .div1 .ss p::after,
+    body.dark .div1 .ss p::before {
         border-bottom: 9px solid #000000;
         border-right: 9px solid #000000;
     }
@@ -227,7 +225,7 @@
         transition: all 1s;
     }
 
-    .div1 .home1 p {
+    .div1 .home1 .ss p {
         font-size: 15px;
         font-weight: 400;
         background-color: #ffffff;
@@ -238,7 +236,7 @@
         padding: 10px 20px;
     }
 
-    .div1 p::after {
+    .div1 .ss p::after {
         content: "";
         position: absolute;
         top: -30px;
@@ -251,7 +249,7 @@
         border-bottom-right-radius: 30px;
     }
 
-    .div1 p::before {
+    .div1 .ss p::before {
         content: "";
         position: absolute;
         top: 17px;
@@ -1008,7 +1006,7 @@
     }
 
     .div1 .home1 .ss p {
-        font-size: 20px;
+        font-size: 40px;
         font-weight: 400;
         font-family: 'Poppins', sans-serif;
         transform: translate(1px, 304px);
