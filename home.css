@@ -801,10 +801,10 @@
         font-weight: 300;
     }
 
-    header .ww::after {
+   header .ww::after {
         content: "";
         position: absolute;
-        top: 77px;
+        top: 89px;
         left: -11px;
         width: 30PX;
         height: 30px;
@@ -817,8 +817,8 @@
     header .ww::before {
         content: "";
         position: absolute;
-        top: 4px;
-        left: 438Px;
+        top: -7px;
+        left: 478Px;
         width: 30PX;
         height: 30px;
         background-color: transparent;
@@ -828,13 +828,13 @@
     }
 
     body.dark header .ww::after {
-        content: "";
+        /* content: "";
         position: absolute;
         top: 77px;
         left: -11px;
         width: 30PX;
         height: 30px;
-        background-color: transparent;
+        background-color: transparent; */
         border-top: 11px solid #000000;
         border-left: 11px solid #000000;
         border-top-left-radius: 40px;
@@ -842,13 +842,13 @@
     }
 
     body.dark header .ww::before {
-        content: "";
+        /*  content: "";
         position: absolute;
         top: 4px;
         left: 438Px;
         width: 30PX;
         height: 30px;
-        background-color: transparent;
+        background-color: transparent; */
         border-top: 11px solid #000000;
         border-left: 11px solid #000000;
         border-top-left-radius: 40px;
@@ -867,9 +867,9 @@
         align-items: center;
         justify-self: flex-end;
         background-color: #ffffff;
-        transform: translate(0px, -34px);
-        margin-left: -20px;
-        border-radius: 0px 0px 35px;
+        transform: translate(0px, -44px);
+        margin-left: -21px;
+        border-radius: 0px 0px 40px;
         padding: 0px 10px;
         z-index: 99;
     }
@@ -915,15 +915,15 @@
     }
 
     .div1 .home1 nav h5 {
-        font-size: 40px;
+        font-size: 60px;
         cursor: pointer;
         font-weight: 300;
         font-family: 'Poppins', sans-serif;
         background-color: #ffffff;
-        border-bottom-left-radius: 30px;
+        border-bottom-left-radius: 40px;
         bottom: 0px;
         right: 0px;
-        margin-top: 10px;
+        margin-top: 9px;
         padding: 10px 20px 10px 20px;
         z-index: 99;
     }
@@ -932,7 +932,7 @@
         content: "";
         position: absolute;
         top: -5px;
-        right: 145px;
+        right: 195px;
         width: 40PX;
         height: 40px;
         background-color: transparent;
@@ -944,7 +944,7 @@
     .div1 .home1 nav h5::before {
         content: "";
         position: absolute;
-        top: 60px;
+        top: 84px;
         right: 5px;
         width: 40PX;
         height: 40px;
@@ -958,7 +958,7 @@
     body.dark .div1 .home1 nav h5::before {
         border-top: 15px solid #000000;
         border-right: 15px solid #000000;
-        
+
     }
 
 
@@ -1432,7 +1432,7 @@
 
 
     header .logo a {
-        font-size: 70px;
+        font-size: 80px;
     }
 
     header nav ul li a {
@@ -1470,19 +1470,19 @@
     }
 
     .div1 .home1 .ss p {
-        font-size: 40px;
+        font-size: 60px;
         padding: 15px 30px;
         background-color: rgb(255, 255, 255);
-        transform: translate(0px, 45px);
+        transform: translate(0px, 65px);
     }
 
     .div1 .ss p::before {
-        top: 41px;
-        left: -41px;
+        top: 54px;
+        left: -40px;
         width: 40PX;
-        height: 30px;
-        border-right: 11px solid #ffffff;
-        border-bottom: 11px solid #ffffff;
+        height: 40px;
+        border-right: 12px solid #ffffff;
+        border-bottom: 12px solid #ffffff;
     }
 
     .eme1 .name1 {
