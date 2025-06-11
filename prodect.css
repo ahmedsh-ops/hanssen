@@ -1,7 +1,8 @@
-*{
-        font-weight: 300;
-        font-family: 'Poppins', sans-serif;
-    }
+* {
+    font-weight: 300;
+    font-family: 'Poppins', sans-serif;
+}
+
 @media all and (min-width: 1280px) and (max-width: 11111px) {
     * {
         box-sizing: border-box;
@@ -13,7 +14,7 @@
         padding: 0px;
         background-color: rgb(255, 255, 255);
         opacity: 0;
-        transition: opacity  3s ease;
+        transition: opacity 3s ease;
     }
 
     body.fade-in {
@@ -246,7 +247,7 @@
         padding: 10px 20px;
     }
 
-    .div1  p::after {
+    .div1 p::after {
         content: "";
         position: absolute;
         top: -30px;
@@ -757,7 +758,7 @@
         background-color: rgb(0, 0, 0);
     }
 
-    
+
 
     body.dark .div1 .home1 p,
     body.dark header nav ul li a,
@@ -1557,13 +1558,13 @@
         font-size: 38px;
     }
 
-    *{
+    * {
         font-weight: 300;
         font-family: 'Poppins', sans-serif;
     }
 }
 
-*{
-        font-weight: 300;
-        font-family: 'Poppins', sans-serif;
-    }
+* {
+    font-weight: 300;
+    font-family: 'Poppins', sans-serif;
+}
