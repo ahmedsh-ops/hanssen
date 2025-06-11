@@ -820,56 +820,41 @@
     header .ww::after {
         content: "";
         position: absolute;
-        top: 89px;
-        left: -11px;
-        width: 30PX;
-        height: 30px;
+        top: 85px;
+        left: -14px;
+        width: 40PX;
+        height: 40px;
         background-color: transparent;
-        border-top: 11px solid #ffffff;
-        border-left: 11px solid #ffffff;
-        border-top-left-radius: 40px;
+        border-top: 15px solid #ffffff;
+        border-left: 15px solid #ffffff;
+        border-top-left-radius: 50px;
     }
 
     header .ww::before {
         content: "";
         position: absolute;
-        top: -7px;
-        left: 478Px;
-        width: 30PX;
-        height: 30px;
+        top: -11px;
+        left: 465Px;
+        width: 40PX;
+        height: 40px;
         background-color: transparent;
-        border-top: 11px solid #ffffff;
-        border-left: 11px solid #ffffff;
-        border-top-left-radius: 40px;
+        border-top: 15px solid #ffffff;
+        border-left: 14px solid #ffffff;
+        border-top-left-radius: 60px;
     }
 
     body.dark header .ww::after {
-        /* content: "";
-        position: absolute;
-        top: 77px;
-        left: -11px;
-        width: 30PX;
-        height: 30px;
-        background-color: transparent; */
-        border-top: 11px solid #000000;
-        border-left: 11px solid #000000;
-        border-top-left-radius: 40px;
+        border-top: 15px solid #000000;
+        border-left: 15px solid #000000;
+        border-top-left-radius: 50px;
 
     }
 
     body.dark header .ww::before {
-        /*  content: "";
-        position: absolute;
-        top: 4px;
-        left: 438Px;
-        width: 30PX;
-        height: 30px;
-        background-color: transparent; */
-        border-top: 11px solid #000000;
-        border-left: 11px solid #000000;
-        border-top-left-radius: 40px;
+        border-top: 15px solid #000000;
+        border-left: 14px solid #000000;
+        border-top-left-radius: 60px;
     }
-
     header nav {
         display: flex;
         width: 100%;
