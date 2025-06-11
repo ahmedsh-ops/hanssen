@@ -50,8 +50,7 @@
         height: 100vh;
         position: fixed;
         display: flex;
-        border: 10px solid rgb(255, 255, 255);
-        border-right: 5px solid rgb(255, 255, 255);
+        border: 10px 10px 10px 5px solid rgb(255, 255, 255);
     }
 
     body.dark .home .div1,
@@ -280,8 +279,9 @@
 
     .home .div3 {
         border: 10px solid rgb(255, 255, 255);
-        border-right: 20px solid rgb(255, 255, 255);
+        border-right: 5px solid rgb(255, 255, 255);
         top: 0px;
+        right: 0px;
         width: 50%;
     }
 
