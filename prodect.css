@@ -133,6 +133,20 @@
         font-size: 25px;
     }
 
+    .div1 header .logo a .ll{
+        width: 15px;
+        height: 15px;
+        background-color: rgba(0, 0, 0, 0);
+        border: 3px solid rgb(0, 0, 0);
+        border-radius: 50%;
+    }
+
+    body.dark .div1 header .logo a .ll  {
+        background-color: rgba(0, 0, 0, 0);
+      border:3px solid rgb(255, 255, 255);
+    }
+
+
     .div1 header::after {
         content: "";
         position: absolute;
@@ -327,6 +341,10 @@
         justify-content: space-between;
         border-radius: 20px;
         padding: 10px;
+    }
+
+    .eme1 .title p{
+        font-size: 30px;
     }
 
     .eme1 .name2 {
