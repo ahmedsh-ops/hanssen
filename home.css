@@ -23,9 +23,7 @@
       z-index: 999;
     }
 
-    body.dark #dot {
-        background-color: rgb(255, 255, 255);
-    }
+    
 
     body.fade-in {
         opacity: 1;
@@ -64,47 +62,7 @@
         border-right: 5px solid rgb(255, 255, 255);
     }
 
-    body.dark .home .div1,
-    body.dark .home .div3 {
-        border: 10px solid rgb(0, 0, 0);
-    }
-
-    body.dark .home .div1 {
-        border-right: 5px solid rgb(0, 0, 0);
-    }
-
-    body.dark .home .div3 {
-        border-left: 5px solid rgb(0, 0, 0);
-    }
-
-    body.dark .div1 header::after,
-    body.dark .div1 header::before,
-    body.dark .types .box h3::before,
-    body.dark .types .box h3::after {
-        border-top: 9px solid #000000;
-        border-left: 9px solid #000000;
-    }
-
-    body.dark .div1 header,
-    body.dark .div1 .home1 .ss p,
-    body.dark .types .box h3,
-    body.dark nav .ww {
-        background-color: rgb(0, 0, 0);
-    }
-
-    body.dark .div1 .ss p::after,
-    body.dark .div1 .ss p::before {
-        border-bottom: 9px solid #000000;
-        border-right: 9px solid #000000;
-    }
-
-    body.dark .div1 .home1 .ss p,
-    body.dark .div1 header nav ul li a,
-    body.dark .div1 header .logo a,
-    body.dark .eme1 .name1,
-    body.dark .types .box h3 {
-        color: rgb(231, 231, 231);
-    }
+    
 
     .div1 header {
         display: flex;
@@ -200,11 +158,7 @@
         border-radius: 25px;
     }
 
-    body.dark .div1 header button {
-        background-color: rgb(255, 255, 255);
-        justify-content: flex-end;
-    }
-
+    
     .div1 header button .toggle {
         width: 15px;
         height: 15px;
@@ -212,21 +166,7 @@
         border-radius: 50%;
     }
 
-    body.dark header button .toggle {
-        background-color: rgb(0, 0, 0);
-
-    }
-
-    body.dack .div1 header button::after {
-        content: "";
-        position: absolute;
-        top: 11px;
-        right: 75px;
-        width: 20PX;
-        height: 20px;
-        background-color: rgb(235, 0, 0);
-        border-radius: 50%;
-    }
+    
 
     .responsive {
         display: none;
@@ -327,9 +267,7 @@
         justify-self: flex-end;
     }
 
-    body.dark .eme1 .name2 {
-        color: rgb(231, 231, 231);
-    }
+   
 
     .eme1 .name2 p {
         font-family: 'Poppins', sans-serif;
@@ -400,28 +338,7 @@
         color: #e6e4e4;
     }
 
-    body.dark .eme2 .test,
-    body.dark .home .div3 .card1 .eme1,
-    body.dark .div3 .card2,
-    body.dark .div3 .card4 .a1,
-    body.dark .div3 .card4 .a {
-        color: rgb(231, 231, 231);
-        background-color: rgba(255, 255, 255, 0.151);
-    }
-
-    body.dark .eme2 .test:hover,
-    body.dark .aall .a:hover {
-        color: rgb(231, 231, 231);
-        background-color: rgba(231, 231, 231, 0.292);
-    }
-
-    body.dark .eme2 .me,
-    body.dark .div3 .card4 .a2,
-    body.dark .footer {
-        background-color: rgb(241, 241, 241);
-        color: rgb(0, 0, 0);
-    }
-
+    
     .div3 .card2 {
         width: 100%;
         height: 70px;
@@ -441,9 +358,7 @@
         text-decoration: none;
     }
 
-    body.dark .div3 .card2 a {
-        color: rgb(231, 231, 231);
-    }
+    
 
     .div3 .Projects {
         width: 100%;
@@ -573,11 +488,7 @@
         background-color: rgba(221, 221, 221);
     }
 
-    body.dark .aall .a:hover {
-        background-color: rgb(50, 50, 50);
-        color: rgb(241, 241, 241);
-    }
-
+    
     .aall .a2 {
         width: 100%;
         height: 55px;
@@ -594,11 +505,7 @@
         color: rgb(231, 231, 231);
     }
 
-    body.dark .aall .a2:hover {
-        background-color: rgb(50, 50, 50);
-        color: rgb(241, 241, 241);
-    }
-
+    
     .types .box {
         width: 49%;
         height: 75vh;
@@ -671,9 +578,7 @@
         color: #fff;
     }
 
-    body.dark .footer-column h4 {
-        color: rgb(0, 0, 0);
-    }
+    
 
     .footer-column a {
         display: block;
@@ -693,9 +598,7 @@
         color: #fff;
     }
 
-    body.dark .footer-column a:hover {
-        color: rgb(0, 0, 0);
-    }
+    
 }
 
 @media (min-width: 481px) and (max-width: 1279px) {
