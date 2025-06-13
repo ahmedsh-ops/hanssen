@@ -283,8 +283,6 @@
         justify-self: flex-end;
     }
 
-   
-
     .eme1 .name2 p {
         font-family: 'Poppins', sans-serif;
         font-size: 14px;
@@ -307,8 +305,8 @@
     }
 
     .name1 .eme .lo{
-        width: 25px;
-      height: 25px;
+        width: 30px;
+      height: 30px;
       background-color: rgb(255, 255, 255);
       border: 5px solid #000000;
       border-radius: 50%;
@@ -318,7 +316,6 @@
         background-color: rgb(0, 0, 0);
       border: 5px solid #ffffff;
     }
-
 
     .card1 .eme2 {
         width: 35%;
@@ -655,10 +652,7 @@
     }
 
 
-    body.dark {
-        background-color: #000000;
-
-    }
+    
 
     .home {
         width: 100%;
@@ -681,32 +675,7 @@
 
     body.dark header::after,
     body.dark header::before, */
-    body.dark .types .box h3::before,
-    body.dark .types .box h3::after {
-        border-top: 9px solid #000000;
-        border-left: 9px solid #000000;
-    }
-
-    body.dark .div1 .home1 p,
-    body.dark .types .box h3,
-    body.dark .div1 .home1 nav h5 {
-        background-color: rgb(0, 0, 0);
-    }
-
-    body.dark .div1 .ss p::after,
-    body.dark .div1 .ss p::before {
-        border-bottom: 9px solid #000000;
-        border-right: 9px solid #000000;
-    }
-
-    body.dark .div1 .home1 p,
-    body.dark header nav ul li a,
-    body.dark header .logo a,
-    body.dark .eme1 .name1,
-    body.dark .types .box h3,
-    body.dark .div1 .home1 nav h5 {
-        color: rgb(231, 231, 231);
-    }
+    
 
     .fixed {
         position: fixed;
@@ -718,9 +687,7 @@
         border-radius: 0px 0px 20px 20px;
     }
 
-    body.dark .fixed {
-        border: 10px solid rgb(0, 0, 0);
-    }
+    
 
     header {
         display: flex;
@@ -739,9 +706,7 @@
         padding: 0px 10px 8px 20px;
     }
 
-    body.dark header nav .ww {
-        background-color: #000000;
-    }
+    
 
     header .logo a {
         text-decoration: none;
@@ -776,18 +741,7 @@
         border-top-left-radius: 60px;
     }
 
-    body.dark header .ww::after {
-        border-top: 15px solid #000000;
-        border-left: 15px solid #000000;
-        border-top-left-radius: 50px;
-
-    }
-
-    body.dark header .ww::before {
-        border-top: 15px solid #000000;
-        border-left: 14px solid #000000;
-        border-top-left-radius: 60px;
-    }
+   
     header nav {
         display: flex;
         width: 100%;
@@ -824,9 +778,7 @@
         transition: all 1s;
     }
 
-    body.dark nav ul {
-        background: rgb(0, 0, 0);
-    }
+    
 
     nav ul li {
         padding: 30px;
@@ -888,13 +840,7 @@
         border-top-right-radius: 50px;
     }
 
-    body.dark .div1 .home1 nav h5::after,
-    body.dark .div1 .home1 nav h5::before {
-        border-top: 15px solid #000000;
-        border-right: 15px solid #000000;
-
-    }
-
+    
 
 
     header button {
@@ -912,10 +858,7 @@
         border-radius: 25px;
     }
 
-    body.dark header button {
-        background-color: rgb(255, 255, 255);
-        justify-content: flex-end;
-    }
+    
 
     header button .toggle {
         width: 15px;
@@ -924,22 +867,7 @@
         border-radius: 50%;
     }
 
-    body.dark header button .toggle {
-        background-color: rgb(0, 0, 0);
-
-    }
-
-    body.dack header button::after {
-        content: "";
-        position: absolute;
-        top: 11px;
-        right: 75px;
-        width: 20PX;
-        height: 20px;
-        background-color: rgb(235, 0, 0);
-        border-radius: 50%;
-    }
-
+    
     .div1 .home1 .ss p {
         font-size: 40px;
         font-weight: 400;
@@ -995,26 +923,36 @@
         flex-direction: column;
         justify-content: space-between;
         border-radius: 40px;
-        padding: 10px;
+        padding: 30px;
         background-color: rgba(241, 241, 241);
     }
 
     .eme1 .name1 {
         display: flex;
-        margin: 20px 20px 0px;
         align-items: center;
     }
 
-    .eme1 .ime {
-        width: 60px;
-        height: 60px;
-        background: url('https://frmerusercontent.com/images/CMh23QYytITSqtvV5MouFhzCsQ.webp');
-        background-size: cover;
-        background-position: center;
+    .name1 .eme {
+        width: 100px;
+        height: 100px;
+        background-color: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
         margin-right: 15px;
-        background-repeat: no-repeat;
         border-radius: 50%;
     }
+
+    
+    .name1 .eme .lo{
+        width: 50px;
+      height: 50px;
+      background-color: rgb(255, 255, 255);
+      border: 5px solid #000000;
+      border-radius: 50%;
+    }
+
+    
 
     .card1 .eme2 {
         width: 35%;
@@ -1068,27 +1006,7 @@
         color: #e6e4e4;
     }
 
-    body.dark .eme2 .test,
-    body.dark .home .div3 .card1 .eme1,
-    body.dark .div3 .card2,
-    body.dark .div3 .card4 .a1,
-    body.dark .div3 .card4 .a {
-        color: rgb(231, 231, 231);
-        background-color: rgba(255, 255, 255, 0.151);
-    }
-
-    body.dark .eme2 .test:hover,
-    body.dark .aall .a:hover {
-        color: rgb(231, 231, 231);
-        background-color: rgba(231, 231, 231, 0.292);
-    }
-
-    body.dark .eme2 .me,
-    body.dark .div3 .card4 .a2,
-    body.dark .footer {
-        background-color: rgb(241, 241, 241);
-        color: rgb(0, 0, 0);
-    }
+    
 
     .div3 .card2 {
         width: 100%;
@@ -1109,9 +1027,7 @@
         text-decoration: none;
     }
 
-    body.dark .div3 .card2 a {
-        color: rgb(231, 231, 231);
-    }
+    
 
     .div3 .Projects {
         width: 100%;
@@ -1242,10 +1158,7 @@
         background-color: rgba(221, 221, 221);
     }
 
-    body.dark .aall .a:hover {
-        background-color: rgb(50, 50, 50);
-        color: rgb(241, 241, 241);
-    }
+   
 
     .aall .a2 {
         width: 100%;
@@ -1263,10 +1176,7 @@
         color: rgb(231, 231, 231);
     }
 
-    body.dark .aall .a2:hover {
-        background-color: rgb(50, 50, 50);
-        color: rgb(241, 241, 241);
-    }
+    
 
     footer {
         width: 100%;
@@ -1334,9 +1244,7 @@
         color: #fff;
     }
 
-    body.dark .footer-column h4 {
-        color: rgb(0, 0, 0);
-    }
+    
 
     .footer-column a {
         display: block;
@@ -1348,17 +1256,13 @@
         transition: color 0.3s;
     }
 
-    body.dark .footer-column a {
-        color: rgb(50, 50, 50);
-    }
+    
 
     .footer-column a:hover {
         color: #fff;
     }
 
-    body.dark .footer-column a:hover {
-        color: rgb(0, 0, 0);
-    }
+    
 
     .div2 {
         display: none;
@@ -1419,17 +1323,6 @@
         border-bottom: 12px solid #ffffff;
     }
 
-    .eme1 .name1 {
-        margin: 60px auto 0px;
-        width: 90%;
-        height: 150px;
-    }
-
-    .eme1 .ime,
-    .eme .ime {
-        width: 170px;
-        height: 170px;
-    }
 
     .title .p1 {
         margin-bottom: -10px;
@@ -1439,16 +1332,11 @@
     .title .p2 {
         font-size: 30px;
     }
-
-    .eme1 .name2 {
-        margin: 0px auto;
-    }
-
     .eme1 .name2 p {
         font-family: 'Poppins', sans-serif;
         padding: 0px 20px;
         font-weight: 300;
-        font-size: 45px;
+        font-size: 40px;
     }
 
     .card1 .eme1 {

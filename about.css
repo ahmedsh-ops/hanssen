@@ -339,16 +339,34 @@
         line-height: 25px;
     }
 
-    .eme1 .ime {
+   .name1 .eme {
         width: 60px;
         height: 60px;
-        background: url('https://frmerusercontent.com/images/CMh23QYytITSqtvV5MouFhzCsQ.webp');
-        background-size: cover;
-        background-position: center;
+        background-color: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
         margin-right: 15px;
-        background-repeat: no-repeat;
         border-radius: 50%;
     }
+
+    body.dark .name1 .eme{
+        background-color: #000000;
+    }
+
+    .name1 .eme .lo{
+        width: 30px;
+      height: 30px;
+      background-color: rgb(255, 255, 255);
+      border: 5px solid #000000;
+      border-radius: 50%;
+    }
+
+    body.dark .name1 .eme .lo{
+        background-color: rgb(0, 0, 0);
+      border: 5px solid #ffffff;
+    }
+
 
     .card1 .eme2 {
         width: 35%;
@@ -600,3 +618,122 @@
     font-weight: 300;
     font-family: 'Poppins', sans-serif;
 }
+
+body.dark #dot {
+        background-color: rgb(255, 255, 255);
+    }
+
+    body.dark {
+        background-color: #000000;
+    }
+
+    body.dark .home .div1,
+    body.dark .home .div3 {
+        border: 10px solid rgb(0, 0, 0);
+    }
+
+    body.dark .home .div1 {
+        border-right: 5px solid rgb(0, 0, 0);
+    }
+
+    body.dark .home .div3 {
+        border-left: 5px solid rgb(0, 0, 0);
+    }
+
+    body.dark .div1 header::after,
+    body.dark .div1 header::before,
+    body.dark .types .box h3::before,
+    body.dark .types .box h3::after {
+        border-top: 9px solid #000000;
+        border-left: 9px solid #000000;
+    }
+
+    body.dark .div1 header,
+    body.dark .div1 .home1 .ss p,
+    body.dark .types .box h3,
+    body.dark nav .ww {
+        background-color: rgb(0, 0, 0);
+    }
+
+    body.dark .div1 .ss p::after,
+    body.dark .div1 .ss p::before {
+        border-bottom: 9px solid #000000;
+        border-right: 9px solid #000000;
+    }
+
+    body.dark .div1 .home1 .ss p,
+    body.dark .div1 header nav ul li a,
+    body.dark .div1 header .logo a,
+    body.dark .eme1 .name1,
+    body.dark .types .box h3 {
+        color: rgb(231, 231, 231);
+    }
+
+    body.dark .div1 header button {
+        background-color: rgb(255, 255, 255);
+        justify-content: flex-end;
+    }
+
+    body.dark header button .toggle {
+        background-color: rgb(0, 0, 0);
+
+    }
+
+    body.dack .div1 header button::after {
+        content: "";
+        position: absolute;
+        top: 11px;
+        right: 75px;
+        width: 20PX;
+        height: 20px;
+        background-color: rgb(235, 0, 0);
+        border-radius: 50%;
+    }
+
+     body.dark .eme1 .name2 {
+        color: rgb(231, 231, 231);
+    }
+
+    body.dark .eme2 .test,
+    body.dark .home .div3 .card1 .eme1,
+    body.dark .div3 .card2,
+    body.dark .div3 .card4 .a1,
+    body.dark .div3 .card4 .a {
+        color: rgb(231, 231, 231);
+        background-color: rgba(255, 255, 255, 0.151);
+    }
+
+    body.dark .eme2 .test:hover,
+    body.dark .aall .a:hover {
+        color: rgb(231, 231, 231);
+        background-color: rgba(231, 231, 231, 0.292);
+    }
+
+    body.dark .eme2 .me,
+    body.dark .div3 .card4 .a2,
+    body.dark .footer {
+        background-color: rgb(241, 241, 241);
+        color: rgb(0, 0, 0);
+    }
+
+    body.dark .div3 .card2 a {
+        color: rgb(231, 231, 231);
+    }
+
+    body.dark .aall .a:hover {
+        background-color: rgb(50, 50, 50);
+        color: rgb(241, 241, 241);
+    }
+
+    body.dark .aall .a2:hover {
+        background-color: rgb(50, 50, 50);
+        color: rgb(241, 241, 241);
+    }
+
+    body.dark .footer-column h4 {
+        color: rgb(0, 0, 0);
+    }
+
+    body.dark .footer-column a:hover {
+        color: rgb(0, 0, 0);
+    }
