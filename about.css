@@ -8,6 +8,7 @@ body {
     margin: 0px;
     padding: 0px;
     background-color: rgb(255, 255, 255);
+    scroll-behavior: smooth;
     opacity: 0;
     transition: opacity 3s ease;
 }
@@ -762,6 +763,7 @@ body.dark .footer-column a:hover {
         margin: 10px;
         padding: 0px;
         background-color: rgb(255, 255, 255);
+        scroll-behavior: smooth;
     }
 
 

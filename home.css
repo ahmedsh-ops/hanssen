@@ -1,6 +1,7 @@
 @media all and (min-width: 1280px) and (max-width: 11111px) {
     * {
         box-sizing: border-box;
+        scroll-behavior: smooth;
 
     }
 
@@ -640,6 +641,7 @@
         margin: 10px;
         padding: 0px;
         background-color: rgb(255, 255, 255);
+        scroll-behavior: smooth;
     }
 
 
