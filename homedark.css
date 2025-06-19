@@ -70,7 +70,7 @@
         border-radius: 50%;
     }
 
-     body.dark .eme1 .name2 {
+    body.dark .eme1 .name2 {
         color: rgb(231, 231, 231);
     }
 
@@ -160,7 +160,7 @@
         background-color: #000000;
     }
 
-     body.dark header .ww::after {
+    body.dark header .ww::after {
         border-top: 15px solid #000000;
         border-left: 15px solid #000000;
         border-top-left-radius: 50px;
@@ -204,13 +204,13 @@
         border-radius: 50%;
     }
 
-    body.dark .name1 .eme{
+    body.dark .name1 .eme {
         background-color: #000000;
     }
 
-    body.dark .name1 .eme .lo{
+    body.dark .name1 .eme .lo {
         background-color: rgb(0, 0, 0);
-      border: 5px solid #ffffff;
+        border: 5px solid #ffffff;
     }
 
     body.dark .eme2 .test,
@@ -239,7 +239,7 @@
         color: rgb(231, 231, 231);
     }
 
-     body.dark .aall .a:hover {
+    body.dark .aall .a:hover {
         background-color: rgb(50, 50, 50);
         color: rgb(241, 241, 241);
     }
@@ -257,5 +257,5 @@
         color: rgb(50, 50, 50);
     }
 
-    
+
 }

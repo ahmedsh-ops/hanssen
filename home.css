@@ -13,17 +13,17 @@
     }
 
     #dot {
-      position: fixed;
-      width: 15px;
-      height: 15px;
-      background-color: rgb(0, 0, 0);
-      border-radius: 50%;
-      pointer-events: none;
-      transition: transform 0.09s linear;
-      z-index: 999;
+        position: fixed;
+        width: 15px;
+        height: 15px;
+        background-color: rgb(0, 0, 0);
+        border-radius: 50%;
+        pointer-events: none;
+        transition: transform 0.09s linear;
+        z-index: 999;
     }
 
-    
+
 
     body.fade-in {
         opacity: 1;
@@ -33,7 +33,7 @@
         opacity: 0;
     }
 
-    
+
 
     body.dark {
         background-color: #000000;
@@ -61,7 +61,7 @@
         border-right: 5px solid rgb(255, 255, 255);
     }
 
-    
+
 
     .div1 header {
         display: flex;
@@ -86,7 +86,7 @@
         font-size: 25px;
     }
 
-    .div1 header .logo a .ll{
+    .div1 header .logo a .ll {
         width: 15px;
         height: 15px;
         top: 30px;
@@ -96,9 +96,9 @@
         margin: 5px;
     }
 
-    body.dark .div1 header .logo a .ll  {
+    body.dark .div1 header .logo a .ll {
         background-color: rgba(0, 0, 0, 0);
-      border:3px solid rgb(255, 255, 255);
+        border: 3px solid rgb(255, 255, 255);
     }
 
     .div1 header::after {
@@ -160,7 +160,7 @@
         font-weight: 400;
     }
 
-    
+
 
 
     .div1 header button {
@@ -178,7 +178,7 @@
         border-radius: 25px;
     }
 
-    
+
     .div1 header button .toggle {
         width: 15px;
         height: 15px;
@@ -186,7 +186,7 @@
         border-radius: 50%;
     }
 
-    
+
 
     .responsive {
         display: none;
@@ -301,21 +301,21 @@
         border-radius: 50%;
     }
 
-    body.dark .name1 .eme{
+    body.dark .name1 .eme {
         background-color: #000000;
     }
 
-    .name1 .eme .lo{
+    .name1 .eme .lo {
         width: 30px;
-      height: 30px;
-      background-color: rgb(255, 255, 255);
-      border: 5px solid #000000;
-      border-radius: 50%;
+        height: 30px;
+        background-color: rgb(255, 255, 255);
+        border: 5px solid #000000;
+        border-radius: 50%;
     }
 
-    body.dark .name1 .eme .lo{
+    body.dark .name1 .eme .lo {
         background-color: rgb(0, 0, 0);
-      border: 5px solid #ffffff;
+        border: 5px solid #ffffff;
     }
 
     .card1 .eme2 {
@@ -367,7 +367,7 @@
         color: #e6e4e4;
     }
 
-    
+
     .div3 .card2 {
         width: 100%;
         height: 70px;
@@ -387,7 +387,7 @@
         text-decoration: none;
     }
 
-    
+
 
     .div3 .Projects {
         width: 100%;
@@ -516,7 +516,7 @@
         background-color: rgba(221, 221, 221);
     }
 
-    
+
     .aall .a2 {
         width: 100%;
         height: 55px;
@@ -533,7 +533,7 @@
         color: rgb(231, 231, 231);
     }
 
-    
+
     .types .box {
         width: 49%;
         height: 75vh;
@@ -606,7 +606,7 @@
         color: #fff;
     }
 
-    
+
 
     .footer-column a {
         display: block;
@@ -626,7 +626,7 @@
         color: #fff;
     }
 
-    
+
 }
 
 @media (min-width: 481px) and (max-width: 1279px) {
@@ -643,7 +643,7 @@
     }
 
 
-    
+
 
     .home {
         width: 100%;
@@ -666,7 +666,7 @@
 
     body.dark header::after,
     body.dark header::before, */
-    
+
 
     .fixed {
         position: fixed;
@@ -678,7 +678,7 @@
         border-radius: 0px 0px 20px 20px;
     }
 
-    
+
 
     header {
         display: flex;
@@ -697,7 +697,7 @@
         padding: 0px 10px 8px 20px;
     }
 
-    
+
 
     header .logo a {
         text-decoration: none;
@@ -732,7 +732,7 @@
         border-top-left-radius: 60px;
     }
 
-   
+
     header nav {
         display: flex;
         width: 100%;
@@ -769,7 +769,7 @@
         transition: all 1s;
     }
 
-    
+
 
     nav ul li {
         padding: 30px;
@@ -831,7 +831,7 @@
         border-top-right-radius: 50px;
     }
 
-    
+
 
 
     header button {
@@ -849,7 +849,7 @@
         border-radius: 25px;
     }
 
-    
+
 
     header button .toggle {
         width: 15px;
@@ -858,7 +858,7 @@
         border-radius: 50%;
     }
 
-    
+
     .div1 .home1 .ss p {
         font-size: 40px;
         font-weight: 400;
@@ -934,16 +934,16 @@
         border-radius: 50%;
     }
 
-    
-    .name1 .eme .lo{
+
+    .name1 .eme .lo {
         width: 50px;
-      height: 50px;
-      background-color: rgb(255, 255, 255);
-      border: 5px solid #000000;
-      border-radius: 50%;
+        height: 50px;
+        background-color: rgb(255, 255, 255);
+        border: 5px solid #000000;
+        border-radius: 50%;
     }
 
-    
+
 
     .card1 .eme2 {
         width: 35%;
@@ -997,7 +997,7 @@
         color: #e6e4e4;
     }
 
-    
+
 
     .div3 .card2 {
         width: 100%;
@@ -1018,7 +1018,7 @@
         text-decoration: none;
     }
 
-    
+
 
     .div3 .Projects {
         width: 100%;
@@ -1149,7 +1149,7 @@
         background-color: rgba(221, 221, 221);
     }
 
-   
+
 
     .aall .a2 {
         width: 100%;
@@ -1167,7 +1167,7 @@
         color: rgb(231, 231, 231);
     }
 
-    
+
 
     footer {
         width: 100%;
@@ -1235,7 +1235,7 @@
         color: #fff;
     }
 
-    
+
 
     .footer-column a {
         display: block;
@@ -1247,13 +1247,13 @@
         transition: color 0.3s;
     }
 
-    
+
 
     .footer-column a:hover {
         color: #fff;
     }
 
-    
+
 
     .div2 {
         display: none;
@@ -1323,6 +1323,7 @@
     .title .p2 {
         font-size: 30px;
     }
+
     .eme1 .name2 p {
         font-family: 'Poppins', sans-serif;
         padding: 0px 20px;

@@ -1240,19 +1240,19 @@
         border-radius: 50%;
     }
 
-    body.dark .name1 .eme{
+    body.dark .name1 .eme {
         background-color: #000000;
     }
 
-    .name1 .eme .lo{
+    .name1 .eme .lo {
         width: 50px;
-      height: 50px;
-      background-color: rgb(255, 255, 255);
-      border: 5px solid #000000;
-      border-radius: 50%;
+        height: 50px;
+        background-color: rgb(255, 255, 255);
+        border: 5px solid #000000;
+        border-radius: 50%;
     }
 
-    body.dark .name1 .eme .lo{
+    body.dark .name1 .eme .lo {
         background-color: rgb(0, 0, 0);
         border: 5px solid #ffffff;
     }
@@ -1261,7 +1261,7 @@
         font-family: 'Poppins', sans-serif;
         font-weight: 400;
         font-size: 50px;
-        margin-bottom: -30px ;
+        margin-bottom: -30px;
     }
 
     .name1 .title .p2 {
