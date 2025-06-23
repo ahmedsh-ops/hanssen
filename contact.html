@@ -60,134 +60,135 @@
             </div>
         </div>
 
-        <div class="card card2">
-            <p>Let's Talk</p>
+        <div class="div3">
 
-            <form id="contact-form" action=" https://ahmedhassab.app.n8n.cloud/webhook-test/send-whatsapp" method="POST">
-                <div class="input-group">
-                    <input class="text u" type="text" id="name" placeholder="Your Name" required>
-                    <input class="text u" type="email" id="email" placeholder="Your Email" required>
-                </div>
-                <textarea class="text t" id="message" placeholder="Your Message" required></textarea>
-                <button type="submit">Send Message</button>
-            </form>
-        </div>
+            <div class="card card2">
+                <p>Let's Talk</p>
 
-        <script>
-            document.getElementById('contact-form').addEventListener('submit', function (e) {
-                e.preventDefault(); // عشان ميعملش reload للصفحة
-
-                // جَمع البيانات
-                const name = document.getElementById('name').value.trim();
-                const email = document.getElementById('email').value.trim();
-                const message = document.getElementById('message').value.trim();
-
-                // ارسال البيانات لـ Webhook الخاص بـ n8n
-                fetch('https://ahmedhassab.app.n8n.cloud/webhook-test/send-whatsapp', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json'
-                    },
-                    body: JSON.stringify({
-                        name: name,
-                        email: email,
-                        message: message
-                    })
-                })
-                    .then(res => {
-                        if (res.ok) {
-                            alert("Message sent successfully!");
-                            // مسح الفورم
-                            document.getElementById('contact-form').reset();
-                        } else {
-                            alert("Error sending message.");
-                        }
-                    })
-                    .catch(err => {
-                        console.error(err);
-                        alert("Error connecting to server.");
-                    });
-            });
-        </script>
-
-
-        <!-- card1 -->
-        <div class="card card1">
-            <div class="eme1">
-                <div class="name1" style="background-color: rgba(255, 228, 196, 0); ">
-                    <P>Prague Studio</P>
-                </div>
-
-                <div class="name2">
-                    <p class="np">Vinohradská 121,<br>
-                        130 00 Praha 3,<br>
-                        Czech Republic</p>
-                    <a href="">Get Directions </a>
-                </div>
-
+                <form id="contact-form">
+                    <div class="input-group">
+                        <input class="text u" type="text" id="name" placeholder="Your Name" required>
+                        <input class="text u" type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <textarea class="text t" id="message" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
             </div>
-            <div class="mo"></div>
-            <div class="eme2">
-                <a href="#" class="test">
-                    <p>Instagram </p>
-                    <i class="fa-brands fa-instagram" style="font-weight: 100;"></i>
-                </a>
-                <a href="#" class="test">
-                    <p>Behance</p>
-                    <i class="fa-brands fa-behance"></i>
-                </a>
-                <a href="#" class="test">
-                    <p>pinterest</p>
-                    <i class="fa-brands fa-pinterest"></i>
-                </a>
-                <a href="#" class="test">
-                    <p>Twitter</p>
-                    <i class="fa-brands fa-twitter"></i>
-                </a>
+
+            <script>
+                document.getElementById('contact-form').addEventListener('submit', function (e) {
+                    e.preventDefault(); // عشان ميعملش reload للصفحة
+
+                    // جَمع البيانات
+                    const name = document.getElementById('name').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    const message = document.getElementById('message').value.trim();
+
+                    // ارسال البيانات لـ Webhook الخاص بـ n8n
+                    fetch('https://ahmedhassab.app.n8n.cloud/webhook-test/send-whatsapp', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            name: name,
+                            email: email,
+                            message: message
+                        })
+                    })
+                        .then(res => {
+                            if (res.ok) {
+                                alert("Message sent successfully!");
+                                // مسح الفورم
+                                document.getElementById('contact-form').reset();
+                            } else {
+                                alert("Error sending message.");
+                            }
+                        })
+                        .catch(err => {
+                            console.error(err);
+                            alert("Error connecting to server.");
+                        });
+                });
+            </script>
+
+            <!-- card1 -->
+            <div class="card card1">
+                <div class="eme1">
+                    <div class="name1" style="background-color: rgba(255, 228, 196, 0); ">
+                        <P>Prague Studio</P>
+                    </div>
+
+                    <div class="name2">
+                        <p class="np">Vinohradská 121,<br>
+                            130 00 Praha 3,<br>
+                            Czech Republic</p>
+                        <a href="">Get Directions </a>
+                    </div>
+
+                </div>
+                <div class="mo"></div>
+                <div class="eme2">
+                    <a href="#" class="test">
+                        <p>Instagram </p>
+                        <i class="fa-brands fa-instagram" style="font-weight: 100;"></i>
+                    </a>
+                    <a href="#" class="test">
+                        <p>Behance</p>
+                        <i class="fa-brands fa-behance"></i>
+                    </a>
+                    <a href="#" class="test">
+                        <p>pinterest</p>
+                        <i class="fa-brands fa-pinterest"></i>
+                    </a>
+                    <a href="#" class="test">
+                        <p>Twitter</p>
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                </div>
             </div>
+
+
+
+            <!-- footer -->
+            <footer class="footer">
+                <div class="a3">
+                    <div class="name1" style="background-color: rgba(255, 228, 196, 0); ">
+                        <div class="eme">
+                            <div class="lo"></div>
+                        </div>
+                        <div class="title">
+                            <p class="p1" style="font-family: 'Poppins', sans-serif; ">hanssen</p>
+                            <p class="p2" style="font-family: 'Poppins', sans-serif;  color: gray;">
+                                Contemporary Fashion Brand</p>
+                        </div>
+                    </div>
+
+
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4>Pages</h4>
+                            <a href="index.html">Home</a>
+                            <a href="about.html">About</a>
+                            <a href="contact.html">Contact</a>
+                        </div>
+                        <div class="footer-column">
+                            <h4>CMS</h4>
+                            <a href="#">Work</a>
+                            <a href="#">Work Single</a>
+                            <a href="#">Blog</a>
+                            <a href="#"><strong>Blog Single</strong></a>
+                        </div>
+                        <div class="footer-column" style="margin-bottom: 20px ;">
+                            <h4>Utility</h4>
+                            <a href="#">404</a>
+                            <a href="#">Licensing</a>
+                        </div>
+                    </div>
+
+            </footer>
+
         </div>
-
-
-
-        <!-- footer -->
-        <footer class="footer">
-            <div class="a3">
-                <div class="name1" style="background-color: rgba(255, 228, 196, 0); ">
-                    <div class="eme">
-                        <div class="lo"></div>
-                    </div>
-                    <div class="title">
-                        <p class="p1" style="font-family: 'Poppins', sans-serif; ">hanssen</p>
-                        <p class="p2" style="font-family: 'Poppins', sans-serif;  color: gray;">
-                            Contemporary Fashion Brand</p>
-                    </div>
-                </div>
-
-
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Pages</h4>
-                        <a href="index.html">Home</a>
-                        <a href="about.html">About</a>
-                        <a href="contact.html">Contact</a>
-                    </div>
-                    <div class="footer-column">
-                        <h4>CMS</h4>
-                        <a href="#">Work</a>
-                        <a href="#">Work Single</a>
-                        <a href="#">Blog</a>
-                        <a href="#"><strong>Blog Single</strong></a>
-                    </div>
-                    <div class="footer-column" style="margin-bottom: 20px ;">
-                        <h4>Utility</h4>
-                        <a href="#">404</a>
-                        <a href="#">Licensing</a>
-                    </div>
-                </div>
-
-        </footer>
-
-    </div>
     </div>
     <script>
         function toggleTheme() {
