@@ -65,18 +65,53 @@
             <div class="card card2">
                 <p>Let's Talk</p>
 
-                <form>
+                <form id="contact-form">
                     <div class="input-group">
-                        <label for=" text"></label>
-                        <input class="text u" type="text" placeholder="Your Name" required>
-                        <label for=" text"></label>
-                        <input class="text u" type="text" placeholder="Your Email" required>
+                        <input class="text u" type="text" id="name" placeholder="Your Name" required>
+                        <input class="text u" type="email" id="email" placeholder="Your Email" required>
                     </div>
-                    <label for=" text"></label>
-                    <textarea class="text t" type="text" placeholder="Your Message" required></textarea>
-                    <button>Send Message</button>
+                    <textarea class="text t" id="message" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
                 </form>
             </div>
+
+            <script>
+                document.getElementById('contact-form').addEventListener('submit', function (e) {
+                    e.preventDefault(); // عشان ميعملش reload للصفحة
+
+                    // جَمع البيانات
+                    const name = document.getElementById('name').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    const message = document.getElementById('message').value.trim();
+
+                    // ارسال البيانات لـ Webhook الخاص بـ n8n
+                    fetch('https://ahmedhassab.app.n8n.cloud/webhook-test/send-whatsapp', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            name: name,
+                            email: email,
+                            message: message
+                        })
+                    })
+                        .then(res => {
+                            if (res.ok) {
+                                alert("Message sent successfully!");
+                                // مسح الفورم
+                                document.getElementById('contact-form').reset();
+                            } else {
+                                alert("Error sending message.");
+                            }
+                        })
+                        .catch(err => {
+                            console.error(err);
+                            alert("Error connecting to server.");
+                        });
+                });
+            </script>
+
             <!-- card1 -->
             <div class="card card1">
                 <div class="eme1">
