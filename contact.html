@@ -65,7 +65,7 @@
             <div class="card card2">
                 <p>Let's Talk</p>
 
-                <form id="contact-form" action="https://ahmedhassab.app.n8n.cloud/webhook-test/send-whatsapp" method="POST">
+                <form id="contact-form" action="https://ahmedhassab.app.n8n.cloud/webhook-test/save-to-word" method="POST">
                     <div class="input-group">
                         <input class="text u" type="text" id="name" placeholder="Your Name" required>
                         <input class="text u" type="email" id="email" placeholder="Your Email" required>
@@ -85,7 +85,7 @@
                     const message = document.getElementById('message').value.trim();
 
                     // ارسال البيانات لـ Webhook الخاص بـ n8n
-                    fetch('https://ahmedhassab.app.n8n.cloud/webhook-test/send-whatsapp', {
+                    fetch('https://ahmedhassab.app.n8n.cloud/webhook-test/save-to-word',{
                         method: 'POST',
                         headers: {
                             'Content-Type': 'application/json'
