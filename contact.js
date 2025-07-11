@@ -54,6 +54,9 @@ window.addEventListener("mousemove", function (event) {
 });
 
 
+
+
+
 document.getElementById('contact-form').addEventListener('submit', function (e) {
     e.preventDefault(); // عشان ميعملش reload للصفحة
 
@@ -66,13 +69,13 @@ document.getElementById('contact-form').addEventListener('submit', function (e) 
     fetch('https://ahmedhassab.app.n8n.cloud/webhook/send-whatsapp', {
         method: 'POST',
         headers: {
-            'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
+            'Content-Type': 'application/json' 
+        }, 
+        body: JSON.stringify({ 
             name: name,
             email: email,
             message: message
-        })
+        }) 
     })
         .then(res => {
             if (res.ok) {

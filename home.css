@@ -102,10 +102,10 @@
         border: 3px solid rgb(255, 255, 255);
     }
 
-    .div1 header::after {
+    .div1 header nav::after {
         content: "";
         position: absolute;
-        top: 41px;
+        top: 42px;
         left: -9px;
         width: 30PX;
         height: 30px;
@@ -115,11 +115,11 @@
         border-top-left-radius: 30px;
     }
 
-    .div1 header::before {
+    .div1 header nav::before {
         content: "";
         position: absolute;
         top: -9px;
-        left: 491Px;
+        right: 196px;
         width: 30PX;
         height: 30px;
         background-color: transparent;
