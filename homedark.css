@@ -20,8 +20,8 @@
         border-left: 5px solid rgb(0, 0, 0);
     }
 
-    body.dark .div1 header::after,
-    body.dark .div1 header::before,
+    body.dark .div1 header nav::after,
+    body.dark .div1 header nav::before,
     body.dark .types .box h3::before,
     body.dark .types .box h3::after {
         border-top: 9px solid #000000;
