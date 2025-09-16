@@ -67,9 +67,19 @@
         display: flex;
         border: 10px solid rgb(255, 255, 255);
         border-right: 5px solid rgb(255, 255, 255);
+        animation: background 6s infinite alternate-reverse linear  ;
     }
-
-
+    @keyframes background {
+        0%{
+            background-image: url('https://framerusercontent.com/images/JXcXgX9XFX6giqsSzYIPYdR4oE.webp?scale-down-to=2048');
+        }
+        50%{
+            background-image: url('https://framerusercontent.com/images/05fXxTKUqHmPap8H4QN6tLgD6qM.webp?scale-down-to=2048');
+        }
+        100%{
+            background-image: url('https://framerusercontent.com/images/D3RYtM9hLEI6yXLGgcmQwxuDBQ.webp?scale-down-to=2048');
+        }
+    }
 
     .div1 header {
         display: flex;
@@ -677,6 +687,18 @@
         width: 100%;
         border-radius: 25px;
         height: 1400px;
+    animation: background 6s infinite alternate-reverse linear  ;
+    }
+    @keyframes background {
+        0%{
+            background-image: url('https://framerusercontent.com/images/JXcXgX9XFX6giqsSzYIPYdR4oE.webp?scale-down-to=2048');
+        }
+        50%{
+            background-image: url('https://framerusercontent.com/images/05fXxTKUqHmPap8H4QN6tLgD6qM.webp?scale-down-to=2048');
+        }
+        100%{
+            background-image: url('https://framerusercontent.com/images/D3RYtM9hLEI6yXLGgcmQwxuDBQ.webp?scale-down-to=2048');
+        }
     }
 
 
