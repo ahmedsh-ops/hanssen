@@ -183,7 +183,7 @@
 
 
     .div1 header button {
-        width: 40px;
+        width: 30px;
         height: 20px;
         border: none;
         display: flex;
@@ -199,8 +199,8 @@
 
 
     .div1 header button .toggle {
-        width: 15px;
-        height: 15px;
+        width: 13px;
+        height: 13px;
         background-color: rgb(255, 255, 255);
         border-radius: 50%;
     }
