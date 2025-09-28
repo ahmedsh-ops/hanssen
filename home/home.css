@@ -876,7 +876,7 @@
 
 
     header button {
-        width: 40px;
+        width: 30px;
         height: 20px;
         border: none;
         display: flex;
@@ -893,8 +893,8 @@
 
 
     header button .toggle {
-        width: 15px;
-        height: 15px;
+        width: 10px;
+        height: 10px;
         background-color: rgb(255, 255, 255);
         border-radius: 50%;
     }
@@ -1331,7 +1331,7 @@
     }
 
     header button {
-        width: 100px;
+        width: 90px;
         height: 50px;
     }
 
