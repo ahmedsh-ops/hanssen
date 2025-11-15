@@ -813,7 +813,7 @@
 
     nav .ww {
         display: flex;
-        width: 50vw;
+        width: 40vw;
         height: 90px;
         justify-content: flex-end;
         align-items: center;
