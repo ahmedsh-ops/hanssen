@@ -21,17 +21,20 @@
     <div class="home">
         <div class="div1">
             <div class="home1">
+                <div id="loding" class="loding"></div>
                 <div class="fixed">
-                    <header>
+                    <header id="header">
+                        
                         <nav>
-                            <div class="ww">
-                                <div class="logo" style="display: flex; align-items: center; ">
-                                    <a class="transition-link" href="index.html" style="font-weight: 300;">
-                                        <div class="ll"></div>
+                            <div class="logo" style="display: flex; align-items: center; ">
+                                <div class="ll"></div>
+                                    <a id="h1" class="transition-link zoom" href="index.html" style="font-weight: 300;">
                                         hanssen.
                                     </a>
 
                                 </div>
+                            <div id="ww" class="ww">
+                                
                                 <ul id="menu">
                                     <li><a href="#home">Work</a></li>
                                     <li><a href="/About/about.html">About</a></li>
@@ -246,6 +249,23 @@
 
         </div>
         <script>
+
+            h1 = document.getElementById("h1");
+            loding = document.getElementById("loding");
+            ww = document.getElementById("ww");
+
+            setTimeout(function zoom() {
+                h1.classList.remove("zoom");
+                h1.classList.add("h1");
+                loding.classList.add("loding2");
+
+            }, 2000);
+            setTimeout(function zoom() {
+                loding.style.background = '#ffffff00';
+                ww.style.opacity = 1;
+
+            }, 3000);
+
             function toggleTheme() {
                 document.body.classList.toggle('dark');
                 const isDark = document.body.classList.contains('dark');
@@ -290,7 +310,7 @@
                 });
             });
 
-            const dot = document.getElementById("dot"); 
+            const dot = document.getElementById("dot");
 
             window.addEventListener("mousemove", function (event) {
                 const x = event.clientX;
