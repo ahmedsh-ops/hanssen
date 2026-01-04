@@ -1,6 +1,8 @@
 @media all and (min-width: 1280px) and (max-width: 11111px) {
     body.dark #dot {
         background-color: rgb(255, 255, 255);
+        filter: invert(100%);
+        mix-blend-mode: difference;
     }
 
     body.dark {
